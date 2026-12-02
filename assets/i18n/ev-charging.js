@@ -263,7 +263,7 @@ window.I18N_DICT = {
     'le.repoP': 'J’ai écrit le registre des sources, les scripts de téléchargement et de profilage, le pipeline Python, le schéma en étoile SQLite, 23 requêtes SQL, les tests, le projet Power BI (PBIP / TMDL) et la documentation. Une seule commande reconstruit tout&nbsp;: <code>python run_pipeline.py</code>.',
     'le.gh': 'Voir le code sur GitHub →',
     'nx.eyebrow': 'Projet suivant',
-    'nx.kicker': 'Expérience professionnelle · Analyse marketing &amp; commerciale',
+    'nx.kicker': 'Stage · Analyse marketing &amp; commerciale',
     'nx.p': 'Analyse de l’acquisition, du tunnel, du pipeline et du MRR, reconstruite publiquement avec des données synthétiques&nbsp;: SQL, Python, qualité des données, Power BI et une décision budgétaire par campagne.',
     'nx.go': 'Voir l’étude de cas<b>→</b>',
     'nx.alt': 'Rapport Power BI de l’étude de cas ODRES (données synthétiques)',
@@ -271,7 +271,7 @@ window.I18N_DICT = {
     'le.all': 'Tous les projets',
 
     'le.next': 'Étude de cas suivante&nbsp;: Cryptobel →',
-    'footer': 'Harry Mulembwe · Data &amp; Reporting Analyst · Bruxelles · Projet personnel sur des données ouvertes officielles'
+    'footer': 'Harry Mulembwe · Junior Data Analyst · Bruxelles · Projet personnel sur des données ouvertes officielles'
   },
 
   nl: {
@@ -537,7 +537,7 @@ window.I18N_DICT = {
     'le.repoP': 'Ik schreef het bronnenregister, de download- en profileringsscripts, de Python-pipeline, het SQLite-sterschema, 23 SQL-query’s, de tests, het Power BI-project (PBIP / TMDL) en de documentatie. Eén commando bouwt alles opnieuw op: <code>python run_pipeline.py</code>.',
     'le.gh': 'Bekijk de code op GitHub →',
     'nx.eyebrow': 'Volgend project',
-    'nx.kicker': 'Professionele ervaring · Marketing- &amp; commerciële analyse',
+    'nx.kicker': 'Stage · Marketing- &amp; commerciële analyse',
     'nx.p': 'Analyse van acquisitie, funnel, pijplijn en MRR, publiek gereconstrueerd met synthetische data: SQL, Python, datakwaliteit, Power BI en een budgetbeslissing per campagne.',
     'nx.go': 'Bekijk de case study<b>→</b>',
     'nx.alt': 'Power BI-rapport uit de ODRES-case study (synthetische data)',
@@ -545,6 +545,6 @@ window.I18N_DICT = {
     'le.all': 'Alle projecten',
 
     'le.next': 'Volgende case study: Cryptobel →',
-    'footer': 'Harry Mulembwe · Data &amp; Reporting Analyst · Brussel · Persoonlijk project op officiële open data'
+    'footer': 'Harry Mulembwe · Junior Data Analyst · Brussel · Persoonlijk project op officiële open data'
   }
 };

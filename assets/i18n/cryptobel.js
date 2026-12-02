@@ -24,7 +24,7 @@ window.I18N_DICT = {
     "stat.1": "posts et commentaires publics collectés sur Reddit et Instagram",
     "stat.2": "messages conservés après nettoyage et regroupés en clusters",
     "stat.3": "profils d’audience, chacun avec une approche de communication",
-    "stat.4": "entretiens téléphoniques avec des personnes arnaquées · plus environ 8&nbsp;000 profils clients segmentés pendant le stage",
+    "stat.4": "entretiens téléphoniques avec des personnes arnaquées",
     "cx.eyebrow": "01 · Contexte &amp; enjeu",
     "cx.title": "Une organisation qui forme à la crypto, sur un marché où l’adoption et les arnaques progressent ensemble.",
     "cx.p1": "Fondée en mai 2023, Cryptobel propose des formations, des webinaires, une ligne téléphonique pour les questions et les signalements d’arnaques, et des événements comme la Crypto Brocante. Son public est mixte&nbsp;: selon ses propres chiffres, environ 40&nbsp;% de seniors (dont un quart victimes d’arnaques), 30&nbsp;% d’adultes actifs en quête de conseils d’investissement et 20&nbsp;% de jeunes arrivés par Instagram.",
@@ -202,11 +202,7 @@ window.I18N_DICT = {
     "le.contact": "Me contacter",
     "le.all": "Tous les projets",
     "le.next": "Étude de cas suivante&nbsp;: ODRES Group →",
-    "ro.intT": "Aussi pendant le stage, hors TFE",
-    "ro.i1": "Environ 8&nbsp;000 profils clients segmentés pour identifier des tendances d’audience et appuyer le ciblage",
-    "ro.i2": "5 tableaux de bord Power BI sur des KPI marketing, clients et de performance",
-    "ro.i3": "1&nbsp;000+ lignes nettoyées et structurées depuis plusieurs sources avec SQL et Python",
-    "footer": "Harry Mulembwe · Marketing · Digital · Data · Bruxelles"
+    "footer": "Harry Mulembwe · Junior Data Analyst &amp; Application Support · Bruxelles"
   },
   "nl": {
     "meta.title": "Case study Cryptobel | Harry Mulembwe",
@@ -232,7 +228,7 @@ window.I18N_DICT = {
     "stat.1": "publieke posts en reacties verzameld op Reddit en Instagram",
     "stat.2": "berichten behouden na opschoning en gegroepeerd in clusters",
     "stat.3": "doelgroepprofielen, elk met een communicatieaanpak",
-    "stat.4": "telefonische interviews met opgelichte personen · plus ongeveer 8.000 klantprofielen gesegmenteerd tijdens de stage",
+    "stat.4": "telefonische interviews met opgelichte personen",
     "cx.eyebrow": "01 · Context &amp; uitdaging",
     "cx.title": "Een organisatie die opleidt over crypto, in een markt waar adoptie en oplichting samen groeien.",
     "cx.p1": "Cryptobel, opgericht in mei 2023, biedt opleidingen, webinars, een telefoonlijn voor vragen en meldingen van oplichting, en evenementen zoals de Crypto Brocante. Het publiek is gemengd: volgens eigen cijfers ongeveer 40% senioren (een kwart van hen slachtoffer van oplichting), 30% werkende volwassenen op zoek naar beleggingsadvies en 20% jongeren die via Instagram binnenkomen.",
@@ -410,10 +406,6 @@ window.I18N_DICT = {
     "le.contact": "Contacteer me",
     "le.all": "Alle projecten",
     "le.next": "Volgende case study: ODRES Group →",
-    "ro.intT": "Ook tijdens de stage, buiten het eindwerk",
-    "ro.i1": "Ongeveer 8.000 klantprofielen gesegmenteerd om doelgroeppatronen te vinden en targeting te ondersteunen",
-    "ro.i2": "5 Power BI-dashboards over marketing-, klant- en performance-KPI’s",
-    "ro.i3": "1.000+ rijen opgeschoond en gestructureerd uit meerdere bronnen met SQL en Python",
-    "footer": "Harry Mulembwe · Marketing · Digital · Data · Brussel"
+    "footer": "Harry Mulembwe · Junior Data Analyst &amp; Application Support · Brussel"
   }
 };

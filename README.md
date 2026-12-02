@@ -1,14 +1,15 @@
 # Harry Mulembwe — Portfolio
 
-Personal portfolio of Harry Mulembwe, Brussels. One hybrid profile, Marketing · Digital · Data, with two entry points by role (Data & Reporting Analyst, Marketing Analytics & Customer Insights) and eight case studies.
+Personal portfolio of Harry Mulembwe, Brussels. Junior Data Analyst & Application Support, with two entry points by role (Junior Data Analyst, Application Support & Testing) and eight case studies.
 Available in English, French and Dutch.
 
 ## Structure
 
 ```text
 index.html                    Landing page: animated welcome, how the portfolio works, the two profile doors, why both, contact
-data/index.html               Profile 01 · Data & Reporting Analyst (hero, workflow, data case studies, personal project, skills, about, CV, contact)
-marketing/index.html          Profile 02 · Marketing & Communication Officer (hero, marketing projects, skills, about, CV, contact)
+data/index.html               Profile 01 · Junior Data Analyst (hero, workflow, data case studies, personal project, skills, about, CV, contact)
+support/index.html            Profile 02 · Application Support & Testing (hero, LexLau, personal reconstruction, Cryptobel scripts, skills, about, CV, contact)
+marketing/index.html          Former marketing profile page. No longer linked from the menus; marketing projects are reached through projects/?f=marketing
 styles.css                    Styles shared by the landing and the two profile pages
 projects/cryptobel/           Cryptobel case study
 projects/index.html           All projects, with All / Hybrid / Data / Marketing filters
@@ -113,8 +114,9 @@ official; household cars are a demand proxy, not EV counts; no figure that is no
 
 ## Marketing & Communication (profile 02)
 
-The site has two profile pages reached from the landing page: `01 · Data, Business & Analytics` (Cryptobel, ODRES, LexLau, EV Charging) and
-`02 · Marketing & Communication` (Komogi, Mangetsu, Akira Fashion, LJE + Mini-Entreprises Sales Day).
+The site has two profile pages reached from the landing page: `01 · Data` (Cryptobel, ODRES, LexLau, EV Charging) and
+`02 · Application Support & Testing` (LexLau, the personal LexLau reconstruction, Cryptobel scripts).
+The marketing projects (Komogi, Mangetsu, Akira Fashion, LJE + Mini-Entreprises Sales Day) stay in "All projects" with their filter, without a dedicated door.
 The marketing case studies follow one structure: Context, Challenge, My role, Approach, Insights,
 Strategy / Solution, Deliverables, Skills, Key learnings, Next project.
 

@@ -930,3 +930,6 @@ a{color:inherit}
 .mk-cryptobel .mk-visual,.mk-odres .mk-visual{aspect-ratio:16/9}
 .mk-cryptobel .mk-visual img,.mk-odres .mk-visual img{object-position:top left}
 @media(max-width:900px){.mk-cryptobel,.mk-odres{grid-column:1/-1}}
+/* Timeline with six steps (LexLau added) */
+@media(min-width:951px){.tline.t6{grid-template-columns:repeat(6,1fr);gap:14px}.tline.t6 li{padding:18px 14px}.tline.t6 b{font-size:15px}}
+.nav a.nav-cta.active{color:#fff}

@@ -1,6 +1,7 @@
 /* ODRES case study translations. English is the default text in projects/odres/index.html. */
 window.I18N_DICT = {
   fr: {
+    'm.roleV': 'Digital Marketing &amp; Data Assistant (stage)',
     'meta.title': 'Étude de cas ODRES | Harry Mulembwe',
     'meta.desc': 'Analyse de la performance marketing et commerciale : SQL, Python, qualité des données, Power BI et recommandations business. Reconstruction publique avec des données synthétiques.',
     'ui.lang': 'Langue',
@@ -13,7 +14,7 @@ window.I18N_DICT = {
     'hero.sub': 'Analyse de la performance marketing &amp; commerciale',
     'hero.copy': 'Comment relier dépenses d’acquisition, qualité des leads, pipeline commercial et revenus récurrents dans un seul modèle de reporting fiable, et en tirer des décisions budgétaires.',
     'hero.discL': 'Confidentialité',
-    'hero.disc': 'Contexte professionnel basé sur une expérience réelle chez ODRES Group. Reconstruction technique publique avec des données synthétiques&nbsp;: aucun client, prospect, chiffre d’affaires ni donnée interne d’ODRES n’est présenté.',
+    'hero.disc': 'Contexte basé sur mon stage chez ODRES Group. Reconstruction technique publique avec des données synthétiques&nbsp;: aucun client, prospect, chiffre d’affaires ni donnée interne d’ODRES n’est présenté.',
     'm.role': 'Rôle',
     'm.company': 'Entreprise',
     'm.period': 'Période',
@@ -36,13 +37,12 @@ window.I18N_DICT = {
     'pb.q': 'Quels canaux d’acquisition méritent plus d’investissement, lesquels génèrent du volume de faible qualité, et où le tunnel perd-il de la valeur&nbsp;?',
 
     'ro.eyebrow': '02 · Mon rôle',
-    'ro.title': 'Ce que j’ai fait chez ODRES, et ce que j’ai reconstruit publiquement.',
-    'ro.p': 'Pendant mon expérience chez ODRES Group, j’ai travaillé sur la performance d’acquisition, le suivi des KPI, le reporting et les recommandations business. Pour rendre ce travail analytique consultable publiquement sans exposer d’informations de l’entreprise, j’ai reconstruit un environnement de reporting représentatif avec des données synthétiques.',
-    'ro.realT': 'Expérience réelle · ODRES Group',
-    'ro.r1': 'Analyse de l’acquisition et de la performance digitale',
-    'ro.r2': 'Suivi des KPI',
-    'ro.r3': 'Reporting récurrent pour la direction',
-    'ro.r4': 'Recommandations marketing et business',
+    'ro.title': 'Ce que j’ai fait chez ODRES et ce que j’ai reconstruit publiquement.',
+    'ro.p': 'Pendant mon stage chez ODRES Group, j’ai structuré les données des clients lors de leur intégration, suivi les KPI de prospection et d’intégration et traduit les analyses en recommandations marketing et commerciales. Pour montrer ce type de travail de reporting publiquement sans exposer d’informations de l’entreprise, j’ai reconstruit un environnement de reporting représentatif avec des données synthétiques.',
+    'ro.realT': 'Stage · ODRES Group',
+    'ro.r1': 'Encodage et structuration des données des entreprises clientes, de leurs fournisseurs et de leurs produits dans Excel et dans l’ERP odres.io lors de l’intégration de nouveaux clients. Ces données alimentaient les rapports Power BI récurrents de la direction.',
+    'ro.r2': 'Suivi des KPI de prospection et d’intégration des nouveaux clients',
+    'ro.r3': 'Traduction des analyses en recommandations marketing et commerciales',
     'ro.pubT': 'Reconstruction publique · cette étude de cas',
     'ro.p1': 'Jeu de données synthétique avec des arbitrages réalistes',
     'ro.p2': 'Modèle SQL et vues de reporting',
@@ -163,7 +163,7 @@ window.I18N_DICT = {
 
     'in.eyebrow': '10 · Enseignements clés',
     'in.title': 'Ce que montre le jeu de données synthétique.',
-    'in.p': 'Dans le jeu de données de démonstration synthétique — ce ne sont pas des résultats d’ODRES. Ce qui compte, c’est le raisonnement, d’un chiffre jusqu’à une décision.',
+    'in.p': 'Ces chiffres viennent du jeu de données de démonstration synthétique. Ce ne sont pas des résultats d’ODRES. Ce qui compte, c’est le raisonnement, d’un chiffre jusqu’à une décision.',
     'in.1n': 'Enseignement 01',
     'in.1t': 'Le volume de leads est trompeur.',
     'in.1p': 'Meta Ads apporte 28&nbsp;% des leads mais seulement 2&nbsp;% des clients, avec un CAC de 3&nbsp;534&nbsp;€ pour un contrat moyen de 892&nbsp;€.',
@@ -228,11 +228,11 @@ window.I18N_DICT = {
     'le.all': 'Tous les projets',
 
     'le.next': 'Étude de cas suivante&nbsp;: LexLau · Klavis →',
-    'ro.r5': 'Structuration des données d’entreprises, de fournisseurs et de produits lors de l’onboarding de clients',
-    'footer': 'Harry Mulembwe · Data &amp; Reporting Analyst · Bruxelles · Données synthétiques, pas des chiffres d’ODRES'
+    'footer': 'Harry Mulembwe · Junior Data Analyst · Bruxelles · Données synthétiques, pas des chiffres d’ODRES'
   },
 
   nl: {
+    'm.roleV': 'Digital Marketing &amp; Data Assistant (stage)',
     'meta.title': 'Case study ODRES | Harry Mulembwe',
     'meta.desc': 'Analyse van marketing- en commerciële prestaties: SQL, Python, datakwaliteit, Power BI en zakelijke aanbevelingen. Publieke reconstructie met synthetische data.',
     'ui.lang': 'Taal',
@@ -245,7 +245,7 @@ window.I18N_DICT = {
     'hero.sub': 'Analyse van marketing- &amp; commerciële prestaties',
     'hero.copy': 'Hoe acquisitie-uitgaven, leadkwaliteit, salespijplijn en terugkerende omzet in één betrouwbaar rapporteringsmodel samenkomen, en omgezet worden in budgetbeslissingen.',
     'hero.discL': 'Vertrouwelijkheid',
-    'hero.disc': 'Professionele context gebaseerd op een echte ervaring bij ODRES Group. Publieke technische reconstructie met synthetische data: er worden geen klanten, prospects, omzet of interne data van ODRES getoond.',
+    'hero.disc': 'Context gebaseerd op mijn stage bij ODRES Group. Publieke technische reconstructie met synthetische data: er worden geen klanten, prospects, omzet of interne data van ODRES getoond.',
     'm.role': 'Rol',
     'm.company': 'Bedrijf',
     'm.period': 'Periode',
@@ -268,13 +268,12 @@ window.I18N_DICT = {
     'pb.q': 'Welke acquisitiekanalen verdienen meer investering, welke leveren volume van lage kwaliteit op, en waar verliest de funnel waarde?',
 
     'ro.eyebrow': '02 · Mijn rol',
-    'ro.title': 'Wat ik bij ODRES deed, en wat ik publiek heb gereconstrueerd.',
-    'ro.p': 'Tijdens mijn ervaring bij ODRES Group werkte ik aan acquisitieprestaties, KPI-opvolging, rapportering en zakelijke aanbevelingen. Om die analytische workflow publiek inzichtelijk te maken zonder bedrijfsinformatie prijs te geven, heb ik een representatieve rapporteringsomgeving gereconstrueerd met synthetische data.',
-    'ro.realT': 'Echte ervaring · ODRES Group',
-    'ro.r1': 'Analyse van acquisitie en digitale prestaties',
-    'ro.r2': 'KPI-opvolging',
-    'ro.r3': 'Terugkerende managementrapportering',
-    'ro.r4': 'Marketing- en zakelijke aanbevelingen',
+    'ro.title': 'Wat ik bij ODRES deed en wat ik publiek heb gereconstrueerd.',
+    'ro.p': 'Tijdens mijn stage bij ODRES Group structureerde ik klantdata bij de onboarding van nieuwe klanten. Ik volgde de KPI’s van prospectie en onboarding op en zette analyses om in marketing- en commerciële aanbevelingen. Om dit soort rapporteringswerk publiek te tonen zonder bedrijfsinformatie prijs te geven, heb ik een representatieve rapporteringsomgeving gereconstrueerd met synthetische data.',
+    'ro.realT': 'Stage · ODRES Group',
+    'ro.r1': 'Invoeren en structureren van de data van klantbedrijven, hun leveranciers en hun producten in Excel en in het ERP odres.io bij de onboarding van nieuwe klanten. Deze data voedden de terugkerende Power BI-rapporten voor de directie.',
+    'ro.r2': 'Opvolging van de KPI’s van prospectie en onboarding van nieuwe klanten',
+    'ro.r3': 'Analyses vertalen naar marketing- en commerciële aanbevelingen',
     'ro.pubT': 'Publieke reconstructie · deze case study',
     'ro.p1': 'Synthetische dataset met realistische afwegingen',
     'ro.p2': 'SQL-model en rapporteringsviews',
@@ -460,7 +459,6 @@ window.I18N_DICT = {
     'le.all': 'Alle projecten',
 
     'le.next': 'Volgende case study: LexLau · Klavis →',
-    'ro.r5': 'Structureren van bedrijfs-, leveranciers- en productdata bij de onboarding van klanten',
-    'footer': 'Harry Mulembwe · Data &amp; Reporting Analyst · Brussel · Synthetische data, geen cijfers van ODRES'
+    'footer': 'Harry Mulembwe · Junior Data Analyst · Brussel · Synthetische data, geen cijfers van ODRES'
   }
 };

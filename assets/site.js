@@ -56,7 +56,7 @@
   // ---- Home gateway: animated transition between the two project families
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var overlay = document.querySelector('.path-overlay');
-  var LABELS = { data: ['01', 'Data · Business · Analytics'], mkt: ['02', 'Marketing · Communication'] };
+  var LABELS = { data: ['01', 'Data · Business · Analytics'], mkt: ['02', 'Application Support · Testing'] };
   var busy = false;
   document.querySelectorAll('[data-path]').forEach(function (a) {
     a.addEventListener('click', function (e) {
