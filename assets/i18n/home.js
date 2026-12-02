@@ -1,6 +1,7 @@
 /* Home page translations. English is the default text in index.html. */
 window.I18N_DICT = {
   fr: {
+    'dp.tag': 'Je transforme les données en reportings clairs, insights actionnables et recommandations concrètes.',
     'sp.tag': 'Je teste des workflows applicatifs, je documente chaque bug et je teste à nouveau le correctif avant clôture.',
     'hm.tag': 'Je teste des applications, je structure les données et je construis des rapports Power BI fiables.',
     'hm.lead': 'Diplômé en Business Data Analysis (EPHEC) après un bachelier en Marketing. Trois stages à Bruxelles et à Charleroi.',
@@ -541,6 +542,7 @@ window.I18N_DICT = {
   },
 
   nl: {
+    'dp.tag': 'Ik zet data om in heldere rapportering, bruikbare inzichten en concrete aanbevelingen.',
     'sp.tag': 'Ik test applicatieworkflows, documenteer elke bug en test de fix opnieuw voor afsluiting.',
     'hm.tag': 'Ik test applicaties, structureer data en bouw betrouwbare Power BI-rapporten.',
     'hm.lead': 'Afgestudeerd in Business Data Analysis (EPHEC), na een bachelor Marketing. Drie stages in Brussel en Charleroi.',

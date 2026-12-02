@@ -37,7 +37,7 @@ window.I18N_DICT = {
     'komogi.nature': 'Travail de fin d’études · Bachelier en Marketing · 2022–2023',
     'lc.mail': 'M’écrire un e-mail',
     'lc.p': 'Analyse de données, reporting, support applicatif et support business. Prenez le CV qui correspond au poste.',
-    'lc.title': 'Un poste à pourvoir&nbsp;? Parlons-en.',
+    'lc.title': 'Un poste à pourvoir&nbsp;? <span style="white-space:nowrap">Parlons-en.</span>',
     'lexlau.cat': 'Tests de workflows d’IA pour une application juridique',
     'lexlau.desc': 'Workflows d’IA testés dans une application juridique pendant le stage. La reconstruction publique avec des données synthétiques est mon projet personnel.',
     'lexlau.f1': 'tests automatisés (projet personnel)',

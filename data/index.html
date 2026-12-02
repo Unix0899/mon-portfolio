@@ -41,8 +41,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="../assets/common.css" />
+  <link rel="stylesheet" href="../assets/home.css" />
 </head>
-<body class="mkp dp">
+<body class="hm">
   <header class="site-header">
     <a class="brand" href="../" aria-label="Harry Mulembwe home">
       <span class="brand-mark">HM</span>
@@ -52,11 +53,10 @@
     <div class="topbar-right">
       <nav class="nav" aria-label="Main navigation">
         <a href="#projects" data-i18n="nav.proj">Projects</a>
-        <a href="#personal" data-i18n="nav.personal">Personal project</a>
         <a href="#skills" data-i18n="nav.skills">Skills</a>
         <a href="#about" data-i18n="nav.about">About</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
-        <a class="nav-switch" href="../support/" data-path="mkt"><b>02</b> <span data-i18n="nav.tosup">Application support profile</span> →</a>
+        <a class="nav-switch" href="../support/"><b>02</b> <span data-i18n="nav.tosup">Application support profile</span> →</a>
         <a class="nav-cta" href="../assets/cv/Harry_Mulembwe_CV_Junior_Data_Analyst_EN.pdf" data-i18n-attr="href:cv.href" target="_blank" rel="noopener">CV</a>
       </nav>
       <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.lang">
@@ -69,265 +69,142 @@
 
   <main id="top">
     <!-- HERO -->
-    <section class="mkp-hero dp-hero">
-      <div class="shell mkp-hero-in">
-        <div class="hero-text mkp-text">
-          <p class="hero-name"><a class="crumb" href="../" data-i18n="hero.crumb">← Portfolio</a> Harry Mulembwe</p>
-          <h1 data-i18n="hero.title">Junior Data Analyst</h1>
-          <p class="mkp-rot"><span data-i18n="dp.rot0">I turn data into</span> <span class="rot" aria-hidden="true"><b data-i18n="dp.r1" style="--n:0">clear reporting</b><b data-i18n="dp.r2" style="--n:1">actionable insights</b><b data-i18n="dp.r3" style="--n:2">practical recommendations</b></span><span class="sr-only" data-i18n="dp.rotAll">clear reporting, actionable insights and practical recommendations</span></p>
-          <p class="hero-lead" data-i18n="dp.lead">Marketing graduate specialised in Business Data Analysis. I clean and structure the data, build the reporting and explain what it means for the marketing, sales or management people who have to decide.</p>
-          <p class="hero-loc"><span class="pin"></span><span data-i18n="hero.loc">Brussels, Belgium</span></p>
+    <section class="hm-hero">
+      <div class="shell hm-hero-in">
+        <div class="hm-hero-text">
+          <a class="hm-crumb" href="../" data-i18n="hero.crumb">← Portfolio</a><br />
           <p class="hero-open"><span class="open-dot" aria-hidden="true"></span><span data-i18n="hero.open">Open to opportunities in Brussels</span></p>
-          <div class="hero-actions">
+          <h1 data-i18n="hero.title">Junior Data Analyst</h1>
+          <p class="hm-tag" data-i18n="dp.tag">I turn data into clear reporting, actionable insights and practical recommendations.</p>
+          <p class="hm-lead" data-i18n="dp.lead">Marketing graduate specialised in Business Data Analysis. I clean and structure the data, build the reporting and explain what it means for the marketing, sales or management people who have to decide.</p>
+          <div class="hm-actions">
             <a class="btn primary" href="#projects" data-i18n="hero.cta1d">View the case studies</a>
             <a class="btn secondary" href="../assets/cv/Harry_Mulembwe_CV_Junior_Data_Analyst_EN.pdf" data-i18n-attr="href:cv.href" target="_blank" rel="noopener" data-i18n="hero.cta2">Download CV</a>
           </div>
-          <dl class="lp-facts">
+          <dl class="hm-meta hm-stats">
             <div><dt data-count="4">4</dt><dd data-i18n="dp.f1">case studies with evidence</dd></div>
             <div><dt data-count="4">4</dt><dd data-i18n="dp.f2">core tools: Power BI, SQL, Excel, Python</dd></div>
             <div><dt data-count="3">3</dt><dd data-i18n="dp.f3">internships: Cryptobel, ODRES Group, LexLau</dd></div>
           </dl>
         </div>
-        <div class="mkp-orbit" aria-hidden="true">
-          <span class="mkp-ring"></span>
-          <img class="mkp-me" src="../assets/img/harry-mulembwe.jpg" alt="" width="640" height="640" />
-          <img class="ob ob1 ob-wide" src="../projects/odres/proof/powerbi_01_executive_overview.jpg" alt="" loading="lazy" />
-          <img class="ob ob2 ob-wide" src="../projects/lexlau/proof/thumb_dashboard.jpg" alt="" loading="lazy" />
-          <img class="ob ob3 ob-wide" src="../projects/odres/proof/powerbi_02_acquisition_funnel.jpg" alt="" loading="lazy" />
-          <img class="ob ob4 ob-wide" src="../projects/cryptobel/proof/01-social-media-overview.jpg" alt="" loading="lazy" />
-          <span class="ob-chip c1">Power BI</span><span class="ob-chip c2">SQL</span><span class="ob-chip c3">Python</span><span class="ob-chip c4">Excel</span>
-        </div>
-      </div>
-      <div class="mkp-band" aria-hidden="true">
-        <div class="mkp-track"><span>POWER BI</span><i>✦</i><span>SQL</span><i>✦</i><span>PYTHON</span><i>✦</i><span>EXCEL</span><i>✦</i><span>DAX</span><i>✦</i><span>KPI</span><i>✦</i><span>SEGMENTATION</span><i>✦</i><span>REPORTING</span><i>✦</i></div>
-        <div class="mkp-track"><span>POWER BI</span><i>✦</i><span>SQL</span><i>✦</i><span>PYTHON</span><i>✦</i><span>EXCEL</span><i>✦</i><span>DAX</span><i>✦</i><span>KPI</span><i>✦</i><span>SEGMENTATION</span><i>✦</i><span>REPORTING</span><i>✦</i></div>
+        <figure class="hm-photo">
+          <img src="../assets/img/harry-mulembwe.jpg" alt="Portrait of Harry Mulembwe" data-i18n-attr="alt:hm.alt" width="640" height="640" />
+          <figcaption>Harry Mulembwe<small data-i18n="hero.title">Junior Data Analyst</small></figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- PITCH -->
-    <section class="section shell mkp-pitch">
-      <div class="fam-intro reveal">
-        <div class="fam-head"><div>
+    <!-- THREE STEPS -->
+    <section class="hm-sec tint">
+      <div class="shell">
+        <div class="hm-head reveal">
           <div class="eyebrow" data-i18n="pt.eyebrow">Why me</div>
           <h2 data-i18n="dq.title">Three things I bring to a data team.</h2>
-        </div></div>
-        <div class="fam-copy"><p data-i18n="dq.p">Trained in marketing before data: I ask what the numbers will be used for before I build them.</p></div>
+          <p data-i18n="dq.p">Trained in marketing before data: I ask what the numbers will be used for before I build them.</p>
+        </div>
+        <div class="hm-steps">
+          <article class="hm-step reveal" style="--i:0">
+            <span class="hm-role-no">01</span>
+            <h3 data-i18n="dq.1t">I make the data trustworthy.</h3>
+            <p data-i18n="dq.1p">Collection, cleaning, validation and documented rules, so that nobody has to wonder whether a figure is right.</p>
+            <dl class="hm-figs"><div><dt data-count="1,985">1,985</dt><dd data-i18n="dq.1a">posts and comments collected and cleaned (Cryptobel)</dd></div><div><dt data-count="443">443</dt><dd data-i18n="dq.1b">quality issues detected and fixed (ODRES, synthetic data)</dd></div></dl>
+            <a class="hm-go" href="../projects/cryptobel/index.html" data-i18n="dq.1l">See it on Cryptobel <b>→</b></a>
+          </article>
+          <article class="hm-step reveal" style="--i:1">
+            <span class="hm-role-no">02</span>
+            <h3 data-i18n="dq.2t">I build reporting people use.</h3>
+            <p data-i18n="dq.2p">SQL views, a clean data model and Power BI pages that each answer one management question.</p>
+            <dl class="hm-figs"><div><dt data-count="47">47</dt><dd data-i18n="dq.2a">DAX measures in a star-schema model</dd></div><div><dt data-count="38">38</dt><dd data-i18n="dq.2b">SQL analysis queries (ODRES, synthetic data)</dd></div></dl>
+            <a class="hm-go" href="../projects/odres/index.html" data-i18n="dq.2l">See it on ODRES <b>→</b></a>
+          </article>
+          <article class="hm-step reveal" style="--i:2">
+            <span class="hm-role-no">03</span>
+            <h3 data-i18n="dq.3t">I end with a recommendation.</h3>
+            <p data-i18n="dq.3p">Segments, insights and a clear next step for marketing, sales or product, written in business language.</p>
+            <dl class="hm-figs"><div><dt data-count="645">645</dt><dd data-i18n="dq.3a">messages clustered into audience profiles (Cryptobel)</dd></div><div><dt data-count="22">22</dt><dd data-i18n="dq.3b">interviews to complete the analysis</dd></div></dl>
+            <a class="hm-go" href="../projects/cryptobel/index.html#segments" data-i18n="dq.3l">See the audience profiles <b>→</b></a>
+          </article>
+        </div>
       </div>
-      <div class="pitch-grid">
-        <article class="pitch p3 reveal" style="--i:0">
-          <span class="pitch-no">01</span>
-          <h3 data-i18n="dq.1t">I make the data trustworthy.</h3>
-          <p data-i18n="dq.1p">Collection, cleaning, validation and documented rules, so that nobody has to wonder whether a figure is right.</p>
-          <dl><div><dt data-count="1,985">1,985</dt><dd data-i18n="dq.1a">posts and comments collected and cleaned (Cryptobel)</dd></div><div><dt data-count="443">443</dt><dd data-i18n="dq.1b">quality issues detected and fixed (ODRES, synthetic data)</dd></div></dl>
-          <a class="text-link" href="../projects/cryptobel/index.html" data-i18n="dq.1l">See it on Cryptobel <b>→</b></a>
-        </article>
-        <article class="pitch p4 reveal" style="--i:1">
-          <span class="pitch-no">02</span>
-          <h3 data-i18n="dq.2t">I build reporting people use.</h3>
-          <p data-i18n="dq.2p">SQL views, a clean data model and Power BI pages that each answer one management question.</p>
-          <dl><div><dt data-count="47">47</dt><dd data-i18n="dq.2a">DAX measures in a star-schema model</dd></div><div><dt data-count="38">38</dt><dd data-i18n="dq.2b">SQL analysis queries (ODRES, synthetic data)</dd></div></dl>
-          <a class="text-link" href="../projects/odres/index.html" data-i18n="dq.2l">See it on ODRES <b>→</b></a>
-        </article>
-        <article class="pitch p1 reveal" style="--i:2">
-          <span class="pitch-no">03</span>
-          <h3 data-i18n="dq.3t">I end with a recommendation.</h3>
-          <p data-i18n="dq.3p">Segments, insights and a clear next step for marketing, sales or product, written in business language.</p>
-          <dl><div><dt data-count="645">645</dt><dd data-i18n="dq.3a">messages clustered into audience profiles (Cryptobel)</dd></div><div><dt data-count="22">22</dt><dd data-i18n="dq.3b">interviews to complete the analysis</dd></div></dl>
-          <a class="text-link" href="../projects/cryptobel/index.html#segments" data-i18n="dq.3l">See the audience profiles <b>→</b></a>
-        </article>
-      </div>
-    </section>
-
-    <!-- TEASER: workflow in three steps -->
-    <section class="teaser shell reveal" aria-label="How I work">
-      <article>
-        <span class="t-step">01 · <span data-i18n="t1.l">Analysis</span></span>
-        <h2 data-i18n="t1.t">From raw data to reliable analysis</h2>
-        <p data-i18n="t1.p">Cleaning, structuring, validation, SQL and Python analysis.</p>
-      </article>
-      <article>
-        <span class="t-step">02 · Business Intelligence</span>
-        <h2 data-i18n="t2.t">From analysis to decision-ready reporting</h2>
-        <p data-i18n="t2.p">Power BI, KPI monitoring, segmentation and dashboards.</p>
-      </article>
-      <article>
-        <span class="t-step">03 · Business</span>
-        <h2 data-i18n="t3.t">From dashboards to recommendations</h2>
-        <p data-i18n="t3.p">Customer insights, marketing performance and business recommendations.</p>
-      </article>
     </section>
 
     <!-- PROJECTS -->
-    <section id="projects" class="section shell fam-section">
-      <div class="fam-intro reveal">
-        <div class="fam-head">
-          <span class="fam-no" aria-hidden="true">01</span>
-          <div>
-            <div class="eyebrow" data-i18n="pr.eyebrow">Data, Business &amp; Analytics</div>
-            <h2 data-i18n="pr.title">Real projects, explained as business problems.</h2>
-          </div>
-        </div>
-        <div class="fam-copy">
-          <p data-i18n="pr.p">Three internships, each presented as a case study: the problem, the data work, the decisions and the evidence. Plus one personal open-data project below.</p>
-          <ul class="mk-bridge" aria-label="Tools" data-i18n-attr="aria-label:pr.toolsL">
-            <li>Power BI</li><li>SQL</li><li>Python</li><li>Excel</li><li data-i18n="pr.b5">Business recommendations</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project-card featured reveal" style="--i:0">
-          <div class="project-top">
-            <span class="project-number">01</span>
-            <span class="project-status nature" data-i18n="nt.1">Internship + final-year thesis · Cryptobel · Jan – Jun 2025</span>
-          </div>
-          <a class="project-visual thumb" href="../projects/cryptobel/index.html" aria-label="Cryptobel case study">
-            <img src="../projects/cryptobel/proof/01-social-media-overview.jpg" alt="Power BI dashboard from the Cryptobel project" onerror="this.parentNode.classList.add('no-img');this.remove()" />
-            <div class="crypto-visual deco" aria-hidden="true">
-              <div class="visual-window">
-                <div class="visual-topline"></div>
-                <div class="visual-grid"><span></span><span></span><span></span><span></span></div>
-                <div class="visual-bars"><i style="--h:72%"></i><i style="--h:48%"></i><i style="--h:88%"></i><i style="--h:61%"></i><i style="--h:36%"></i></div>
-              </div>
-            </div>
-          </a>
-          <div class="project-body">
-            <p class="project-kicker">Cryptobel · 2025</p>
-            <h3 data-i18n="p1.title">Audience Segmentation &amp; Business Intelligence</h3>
-            <p data-i18n="p1.desc">Using social-media data, NLP, clustering and Power BI to better understand Web3 audiences and support communication decisions.</p>
-            <dl class="mk-figures">
-              <div><dt data-count="1,985">1,985</dt><dd data-i18n="dc.1a">posts and comments collected</dd></div>
-              <div><dt data-count="645">645</dt><dd data-i18n="dc.1b">messages clustered</dd></div>
-              <div><dt data-count="5">5</dt><dd data-i18n="dc.1c">Power BI report pages</dd></div>
-            </dl>
-            <div class="tags">
-              <span>Python</span><span>SQL / SQLite</span><span data-i18n="tag.clean">Data Cleaning</span><span>NLP</span><span>DistilCamemBERT</span><span>TF-IDF</span><span>K-means</span><span>Power BI</span><span data-i18n="tag.seg">Segmentation</span><span data-i18n="tag.recs">Business Recommendations</span>
-            </div>
-            <a class="text-link" href="../projects/cryptobel/index.html" data-i18n="p1.link">View case study <b>→</b></a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" style="--i:1">
-          <div class="project-top">
-            <span class="project-number">02</span>
-            <span class="project-status nature" data-i18n="nt.2">Internship · ODRES Group</span>
-          </div>
-          <a class="project-visual thumb" href="../projects/odres/index.html" aria-label="ODRES case study">
-            <img src="../projects/odres/proof/powerbi_01_executive_overview.jpg" alt="Power BI report from the ODRES case study (synthetic data)" onerror="this.parentNode.classList.add('no-img');this.remove()" />
-            <div class="odres-visual deco" aria-hidden="true">
-              <div class="metric-card"><b>KPI</b><span>↑</span></div>
-              <div class="metric-card"><b data-i18n="tag.rep">Reporting</b><span>↗</span></div>
-              <div class="metric-card"><b data-i18n="mc.ins">Insights</b><span>●</span></div>
-            </div>
-          </a>
-          <div class="project-body">
-            <p class="project-kicker">ODRES Group · 2025–2026</p>
-            <h3 data-i18n="p3.title">Marketing Performance &amp; KPI Reporting</h3>
-            <p data-i18n="p3.desc">Acquisition, funnel, pipeline and MRR analytics rebuilt publicly with synthetic data: SQL, Python, data quality, Power BI and a budget decision for every campaign.</p>
-            <dl class="mk-figures">
-              <div><dt data-count="47">47</dt><dd data-i18n="dc.2a">DAX measures</dd></div>
-              <div><dt data-count="6">6</dt><dd data-i18n="dc.2b">dashboard pages, synthetic data</dd></div>
-            </dl>
-            <div class="tags">
-              <span data-i18n="tag.ma">Marketing Analytics</span><span>KPI</span><span data-i18n="tag.rep">Reporting</span><span data-i18n="tag.dig">Digital Performance</span><span data-i18n="tag.ba">Business Analysis</span><span data-i18n="tag.rec">Recommendations</span>
-            </div>
-            <a class="text-link" href="../projects/odres/index.html" data-i18n="p3.link">View case study <b>→</b></a>
-          </div>
-        </article>
-
-        <article class="project-card reveal" style="--i:2">
-          <div class="project-top">
-            <span class="project-number">03</span>
-            <span class="project-status nature" data-i18n="nt.3">Functional Analyst Intern · LexLau</span>
-          </div>
-          <a class="project-visual thumb" href="../projects/lexlau/index.html" aria-label="LexLau / Klavis case study">
-            <img src="../projects/lexlau/proof/thumb_dashboard.jpg" alt="AI workflow demo dashboard from the LexLau case study (synthetic data)" onerror="this.parentNode.classList.add('no-img');this.remove()" />
-            <div class="lex-visual deco" aria-hidden="true">
-              <div class="ai-ring"></div>
-              <div class="ai-lines"><span></span><span></span><span></span></div>
-            </div>
-          </a>
-          <div class="project-body">
-            <p class="project-kicker">LexLau · Klavis.app · 2026</p>
-            <h3 data-i18n="p2.title">AI workflow testing for a legal application</h3>
-            <p data-i18n="p2.desc">Testing AI workflows on PDF, image and DOCX files in a legal application, reproducing bugs, comparing expected and actual results and documenting each case for the product team, with respect for confidentiality.</p>
-            <div class="tags">
-              <span data-i18n="tag.aiw">AI workflows</span><span data-i18n="ssk.1">Functional testing</span><span data-i18n="ssk.2">Bug reproduction</span><span data-i18n="ssk.3">Documentation</span><span>GitLab</span><span data-i18n="tag.conf">Confidentiality</span>
-            </div>
-            <a class="text-link" href="../projects/lexlau/index.html" data-i18n="p2.link">View case study <b>→</b></a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- PERSONAL PROJECT -->
-    <section id="personal" class="section shell pp-section">
-      <div class="fam-intro reveal">
-        <div class="fam-head"><div>
-          <div class="eyebrow" data-i18n="pp.eyebrow">Personal project</div>
-          <h2 data-i18n="pp.title">One project of my own, on official Belgian open data.</h2>
-        </div></div>
-        <div class="fam-copy"><p data-i18n="pp.p">Outside any internship or job, I merged three regional charging datasets and Statbel statistics into one Belgium-wide model, from the raw files to a Power BI report I built and checked against SQL.</p></div>
-      </div>
-      <article class="pp-card reveal">
-        <div class="pp-head">
-          <div class="pp-text">
-            <p class="pp-kicker"><span data-i18n="pp.k1">Personal project</span><span data-i18n="pp.k2">Official open data</span><span>2026</span></p>
-            <h3>Belgian EV Charging Infrastructure Intelligence</h3>
-            <p class="pp-desc" data-i18n="pp.desc">A geospatial Data &amp; BI project I built to analyse whether Belgium's charging infrastructure is keeping pace with the EV transition and to identify potential territorial coverage gaps.</p>
-          </div>
-          <dl class="pp-figures">
-            <div><dt data-count="110,161">110,161</dt><dd data-i18n="pp.f1">public charging points I analysed</dd></div>
-            <div><dt data-count="565">565</dt><dd data-i18n="pp.f2">municipalities</dd></div>
-            <div><dt data-i18n="pp.num3">3.3×</dt><dd data-i18n="pp.f3">more charging points per car in Flanders and Brussels than in Wallonia</dd></div>
-            <div><dt data-count="88">88</dt><dd data-i18n="pp.f4">candidate municipalities for additional capacity</dd></div>
-          </dl>
-        </div>
-        <a class="pp-shot" href="../projects/ev-charging/index.html" aria-label="Belgian EV Charging case study">
-          <img src="../projects/ev-charging/proof/powerbi_01_executive_overview.jpg" alt="Power BI report of the EV Charging project, executive overview page (real screenshot)" data-i18n-attr="alt:pp.alt" loading="lazy" width="1288" height="748" />
-        </a>
-        <p class="pp-cap" data-i18n="pp.cap">Page 1 of 3 of the Power BI report I built (real screenshot). The gaps are relative differences between territories, not measured shortages.</p>
-        <div class="pp-foot">
-          <div class="tags"><span>Python</span><span>GeoPandas</span><span>SQL</span><span>Power BI</span></div>
-          <div class="pp-actions">
-            <a class="btn light-btn" href="../projects/ev-charging/index.html"><span data-i18n="pp.cta">View the case study</span> <b>→</b></a>
-            <a class="btn outline-light" href="https://github.com/Unix0899/belgian-ev-charging-infrastructure-intelligence" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- PATH -->
-    <section id="path" class="section shell mkp-path">
-      <div class="fam-intro reveal">
-        <div class="fam-head"><div>
-          <div class="eyebrow" data-i18n="tl.eyebrow">My path</div>
-          <h2 data-i18n="tl.titled">From marketing questions to data answers.</h2>
-        </div></div>
-        <div class="fam-copy"><p data-i18n="tl.p">Each step added a tool to the same job: understanding people and helping a team decide.</p></div>
-      </div>
-      <ol class="tline t6">
-        <li class="reveal" style="--i:0"><span class="tl-date">2020 – 2024</span><b data-i18n="tl.1t">Bachelor in Marketing · Arts &amp; Culture track</b><em>EPHEC</em><p data-i18n="tl.1p">Where the audience research and the manga publishing projects come from.</p></li>
-        <li class="reveal" style="--i:1"><span class="tl-date" data-i18n="tl.2d">Feb – May 2023</span><b data-i18n="tl.2t">Communication Intern</b><em>LJE · Les Jeunes Entreprises</em><p data-i18n="tl.2p">Press release, press kit, poster, stories, campaign formats and award cheques.</p></li>
-        <li class="reveal" style="--i:2"><span class="tl-date">2024 – 2025</span><b data-i18n="tl.3t">Bachelor of Specialisation in Business Data Analysis</b><em>EPHEC</em><p data-i18n="tl.3p">SQL, Python and Power BI, to measure what marketing does.</p></li>
-        <li class="reveal" style="--i:3"><span class="tl-date" data-i18n="tl.4d">Jan – Jun 2025</span><b data-i18n="tl.4t">Marketing Data Analyst Intern</b><em>Cryptobel</em><p data-i18n="tl.4p">Audience segmentation and a five-page Power BI report on social-media data.</p></li>
-        <li class="reveal" style="--i:4"><span class="tl-date" data-i18n="tl.5d">Nov 2025 – Jun 2026</span><b data-i18n="tl.5t">Digital Marketing &amp; Data Assistant (internship)</b><em>ODRES Group</em><p data-i18n="tl.5p">Client data structured in Excel and in the ERP, prospecting and onboarding KPIs tracked, analyses turned into recommendations.</p></li>
-        <li class="reveal now" style="--i:5"><span class="tl-date" data-i18n="tl.6d">Jun – Sep 2026</span><b data-i18n="tl.6t">Functional Analyst Intern</b><em>LexLau</em><p data-i18n="tl.6p">AI workflow testing in a legal application, bug reproduction, documentation and retesting of fixes.</p></li>
-      </ol>
-    </section>
-
-    <!-- SKILLS MAP -->
-    <section id="skills" class="section skills-wrap">
+    <section id="projects" class="hm-sec">
       <div class="shell">
-        <div class="section-heading">
-          <div>
-            <div class="eyebrow" data-i18n="sk.eyebrow">Skills map</div>
-            <h2 data-i18n="sk.title">Every skill, linked to where I used it.</h2>
-          </div>
+        <div class="hm-head reveal">
+          <div class="eyebrow" data-i18n="pr.eyebrow">Data, Business &amp; Analytics</div>
+          <h2 data-i18n="pr.title">Real projects, explained as business problems.</h2>
+          <p data-i18n="pr.p">Three internships, each presented as a case study: the problem, the data work, the decisions and the evidence. Plus one personal open-data project below.</p>
+        </div>
+        <div class="hm-rows">
+          <article class="hm-row reveal">
+            <div class="hm-row-img"><img src="../projects/cryptobel/proof/01-social-media-overview.jpg" alt="Power BI dashboard from the Cryptobel project" data-i18n-attr="alt:sp3.alt" loading="lazy" /></div>
+            <div>
+              <span class="hm-row-date" data-i18n="nt.1">Internship + final-year thesis · Cryptobel · Jan – Jun 2025</span>
+              <h3 data-i18n="p1.title">Audience Segmentation &amp; Business Intelligence</h3>
+              <p class="hm-row-p" data-i18n="p1.desc">Using social-media data, NLP, clustering and Power BI to better understand Web3 audiences and support communication decisions.</p>
+              <dl class="hm-figs">
+                <div><dt data-count="1,985">1,985</dt><dd data-i18n="dc.1a">posts and comments collected</dd></div>
+                <div><dt data-count="645">645</dt><dd data-i18n="dc.1b">messages clustered</dd></div>
+                <div><dt data-count="5">5</dt><dd data-i18n="dc.1c">Power BI report pages</dd></div>
+              </dl>
+              <p class="hm-chips"><i>Python</i><i>SQL / SQLite</i><i>NLP</i><i>K-means</i><i>Power BI</i><i data-i18n="tag.seg">Segmentation</i></p>
+              <a class="hm-go" href="../projects/cryptobel/index.html" data-i18n="p1.link">View case study <b>→</b></a>
+            </div>
+          </article>
+          <article class="hm-row reveal">
+            <div class="hm-row-img"><img src="../projects/odres/proof/powerbi_01_executive_overview.jpg" alt="Power BI report from the ODRES case study (synthetic data)" data-i18n-attr="alt:hm.x2.alt" loading="lazy" /></div>
+            <div>
+              <span class="hm-row-date" data-i18n="nt.2">Internship · ODRES Group</span>
+              <h3 data-i18n="p3.title">Marketing Performance &amp; KPI Reporting</h3>
+              <p class="hm-row-p" data-i18n="p3.desc">Acquisition, funnel, pipeline and MRR analytics rebuilt publicly with synthetic data: SQL, Python, data quality, Power BI and a budget decision for every campaign.</p>
+              <dl class="hm-figs">
+                <div><dt data-count="47">47</dt><dd data-i18n="dc.2a">DAX measures</dd></div>
+                <div><dt data-count="6">6</dt><dd data-i18n="dc.2b">dashboard pages, synthetic data</dd></div>
+              </dl>
+              <p class="hm-chips"><i data-i18n="tag.ma">Marketing Analytics</i><i>KPI</i><i data-i18n="tag.rep">Reporting</i><i>SQL</i><i>Power BI</i></p>
+              <a class="hm-go" href="../projects/odres/index.html" data-i18n="p3.link">View case study <b>→</b></a>
+            </div>
+          </article>
+          <article class="hm-row reveal">
+            <div class="hm-row-img"><img src="../projects/lexlau/proof/thumb_dashboard.jpg" alt="AI workflow demo dashboard from the LexLau case study (synthetic data)" data-i18n-attr="alt:hm.x1.alt" loading="lazy" /></div>
+            <div>
+              <span class="hm-row-date" data-i18n="nt.3">Functional Analyst Intern · LexLau</span>
+              <h3 data-i18n="p2.title">AI workflow testing for a legal application</h3>
+              <p class="hm-row-p" data-i18n="p2.desc">Testing AI workflows on PDF, image and DOCX files in a legal application, reproducing bugs, comparing expected and actual results and documenting each case for the product team, with respect for confidentiality.</p>
+              <p class="hm-chips"><i data-i18n="tag.aiw">AI workflows</i><i data-i18n="ssk.1">Functional testing</i><i data-i18n="ssk.2">Bug reproduction</i><i data-i18n="ssk.3">Documentation</i><i>GitLab</i></p>
+              <a class="hm-go" href="../projects/lexlau/index.html" data-i18n="p2.link">View case study <b>→</b></a>
+            </div>
+          </article>
+          <article class="hm-row reveal" id="personal">
+            <div class="hm-row-img"><img src="../projects/ev-charging/proof/powerbi_01_executive_overview.jpg" alt="Power BI report of the EV Charging project, executive overview page (real screenshot)" data-i18n-attr="alt:pp.alt" loading="lazy" /></div>
+            <div>
+              <span class="hm-row-date"><span data-i18n="pp.k1">Personal project</span> · <span data-i18n="pp.k2">Official open data</span> · 2026</span>
+              <h3>Belgian EV Charging Infrastructure Intelligence</h3>
+              <p class="hm-row-p" data-i18n="pp.desc">A geospatial Data &amp; BI project I built to analyse whether Belgium's charging infrastructure is keeping pace with the EV transition and to identify potential territorial coverage gaps.</p>
+              <dl class="hm-figs">
+                <div><dt data-count="110,161">110,161</dt><dd data-i18n="pp.f1">public charging points I analysed</dd></div>
+                <div><dt data-count="565">565</dt><dd data-i18n="pp.f2">municipalities</dd></div>
+              </dl>
+              <p class="hm-chips"><i>Python</i><i>GeoPandas</i><i>SQL</i><i>Power BI</i></p>
+              <a class="hm-go" href="../projects/ev-charging/index.html"><span data-i18n="pp.cta">View the case study</span> <b>→</b></a>
+              <a class="hm-go hm-alt" href="https://github.com/Unix0899/belgian-ev-charging-infrastructure-intelligence" target="_blank" rel="noopener">GitHub <b>↗</b></a>
+            </div>
+          </article>
+        </div>
+        <p class="hm-more reveal"><a class="btn secondary" href="../projects/" data-i18n="sw.all">All 8 projects, with filters →</a></p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="hm-sec tint">
+      <div class="shell">
+        <div class="hm-head reveal">
+          <div class="eyebrow" data-i18n="sk.eyebrow">Skills map</div>
+          <h2 data-i18n="sk.title">Every skill, linked to where I used it.</h2>
           <p data-i18n="sk.p">No percentage bars. Each skill, analytical or marketing, points to the project where it was applied, so you can check the evidence.</p>
         </div>
-
-        <ul class="skill-map reveal">
+        <ul class="hm-skills reveal">
           <li><b>Python</b><span class="used"><span data-i18n="sk.used">Used in</span> <a href="../projects/cryptobel/index.html#method">Cryptobel</a><a href="../projects/odres/index.html#quality">ODRES</a><a href="../projects/lexlau/index.html#stack">LexLau</a><a href="../projects/ev-charging/index.html#stack">EV Charging</a></span></li>
           <li><b>SQL</b><span class="used"><span data-i18n="sk.used">Used in</span> <a href="../projects/cryptobel/index.html#method">Cryptobel</a><a href="../projects/odres/index.html#sql">ODRES</a><a href="../projects/lexlau/index.html#ev7">LexLau</a><a href="../projects/ev-charging/index.html#analysis">EV Charging</a></span></li>
           <li><b>Power BI</b><span class="used"><span data-i18n="sk.used">Used in</span> <a href="../projects/cryptobel/index.html#proof">Cryptobel</a><a href="../projects/odres/index.html#dashboard">ODRES</a><a href="../projects/ev-charging/index.html#dashboard">EV Charging</a></span></li>
@@ -340,26 +217,24 @@
           <li><b data-i18n="sk.ai">AI / LLM</b><span class="used"><span data-i18n="sk.used">Used in</span> <a href="../projects/lexlau/index.html#workflow">LexLau</a></span></li>
           <li><b data-i18n="sk.recs">Business Recommendations</b><span class="used"><span data-i18n="sk.used">Used in</span> <a href="../projects/cryptobel/index.html#recommendations">Cryptobel</a><a href="../projects/odres/index.html#recommendations">ODRES</a><a href="../projects/lexlau/index.html#bugs">LexLau</a><a href="../projects/komogi/index.html#strategy">Komogi</a></span></li>
         </ul>
-        <p class="map-note"><span class="legend-live"></span><span data-i18n="sk.l1">Case study online</span></p>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section id="about" class="section about-wrap">
-      <div class="shell about-grid reveal">
-        <div>
+    <section id="about" class="hm-sec">
+      <div class="shell hm-about reveal">
+        <div class="hm-head">
           <div class="eyebrow" data-i18n="ab.eyebrow">About</div>
           <h2 data-i18n="ab.title">Marketing gave me the business questions. Data gave me better ways to answer them.</h2>
         </div>
-        <div class="about-copy">
+        <div>
           <p data-i18n="ab.p1">I started with a Bachelor in Marketing before specialising in Business Data Analysis. That combination naturally led me toward roles where data is used to understand customers, performance and business decisions.</p>
           <p data-i18n="ab.p2">What I enjoy most is not simply building a dashboard or running an analysis. I like understanding what the team actually needs to know, making the data reliable enough to trust and presenting the result in a way that leads to action.</p>
-          <dl class="about-facts">
+          <dl class="hm-meta">
             <div><dt data-i18n="ab.eduL">Education</dt><dd data-i18n="ab.edu">Bachelor of Specialisation in Business Data Analysis · Bachelor in Marketing (EPHEC) · Management Informatics (ESI, 2019–2020)</dd></div>
             <div><dt data-i18n="ab.langL">Languages</dt><dd data-i18n="ab.lang">French (native) · English (C1) · Spanish (A2) · Dutch (A1, improving)</dd></div>
             <div><dt data-i18n="ab.certL">Certifications</dt><dd>Google Analytics · Introduction to SQL · Inbound Marketing</dd></div>
           </dl>
-          <a class="text-link" href="#contact" data-i18n="ab.link">Let’s connect <b>→</b></a>
         </div>
       </div>
     </section>
@@ -395,12 +270,6 @@
     </section>
 
   </main>
-
-  <nav class="fam-switch" aria-label="Profiles" data-i18n-attr="aria-label:fs.label">
-    <a href="#projects" class="active" data-path="data"><b>01</b><span data-i18n="fs.data">Data</span></a>
-    <a href="../support/" data-path="mkt"><b>02</b><span data-i18n="fs.sup">Support</span></a>
-  </nav>
-  <div class="path-overlay" aria-hidden="true"><span class="po-no"></span><span class="po-label"></span></div>
 
   <footer class="footer shell">
     <span data-i18n="ft.1">Harry Mulembwe · Junior Data Analyst</span>

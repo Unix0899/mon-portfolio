@@ -109,3 +109,19 @@
 @media(max-width:900px){.hm-steps,.hm-about{grid-template-columns:1fr}}
 @media(max-width:620px){.hm-skills li{grid-template-columns:1fr}}
 .hm-about .hm-head h2{font-size:clamp(28px,3vw,40px)}
+
+.hm-step .hm-figs{flex-direction:column;gap:6px;margin:auto 0 20px;padding-top:16px;border-top:1px solid var(--line)}
+.hm-step .hm-figs dt{min-width:3.2em;font-size:20px}
+.hm-step p{margin-bottom:18px}
+.hm-row .hm-alt{position:relative;z-index:1;margin-left:22px}
+.hm-row .hm-alt::after{content:none}
+.hm-crumb+.eyebrow{margin-top:6px}
+.hm.pj .pj-head{padding-top:clamp(40px,6vw,80px)}
+.hm.pj .hm-head{margin-bottom:8px}
+.hm.pj .hm-head .hm-crumb{display:block}
+.hm.pj .hm-head h1{margin:0;font-size:clamp(36px,5vw,68px);font-weight:800;line-height:1.04;letter-spacing:-.045em;color:var(--navy)}
+.hm.pj .pj-card{border-radius:24px}
+.hm.pj .pj-card:hover{border-color:var(--navy);box-shadow:var(--shadow);transform:translateY(-5px)}
+.hm.pj .pj-card h3{color:var(--navy);font-weight:800}
+.hm.pj .pj-filters button.is-on i{color:#9fd9d6}
+.hm.pj .pj-cats .c-mkt{background:#f1f4f7;color:var(--navy);border-color:var(--line)}
