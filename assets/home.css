@@ -79,3 +79,33 @@
   .hm-role:hover{transform:none}
   .hm-row:hover .hm-row-img img{transform:none}
 }
+
+/* Profile pages */
+.hm-crumb{display:inline-block;margin:0 0 18px;font-size:14px;font-weight:700;color:var(--muted);text-decoration:none}
+.hm-crumb:hover{color:var(--navy)}
+.hm-stats dt{font-size:36px;font-weight:800;letter-spacing:-.04em;line-height:1;text-transform:none;color:var(--navy)}
+.hm-stats dd{max-width:15em;font-size:13px;font-weight:500;color:var(--muted)}
+.hm-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.hm-step{display:flex;flex-direction:column;padding:clamp(24px,2.6vw,34px);border-radius:24px;background:#fff;border:1px solid var(--line)}
+.hm-step h3{margin:14px 0 0;font-size:clamp(20px,1.9vw,25px);font-weight:800;line-height:1.2;letter-spacing:-.03em;color:var(--navy)}
+.hm-step p{margin:12px 0 22px;font-size:16px;color:var(--muted)}
+.hm-step .hm-go{text-decoration:none}
+.hm-step:hover .hm-go b{transform:translateX(5px)}
+.hm-row .hm-chips{margin:0 0 18px}
+.hm-figs{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 16px}
+.hm-figs div{display:flex;align-items:baseline;gap:8px}
+.hm-figs dt{font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+.hm-figs dd{margin:0;font-size:14px;color:var(--muted)}
+.hm-skills{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.hm-skills li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:8px 32px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.hm-skills b{font-size:18px;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+.hm-skills .used{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.hm-skills a{padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;color:var(--navy);text-decoration:none;transition:border-color .2s}
+.hm-skills a:hover{border-color:var(--teal)}
+.hm-about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,90px);align-items:start}
+.hm-about .hm-head{margin:0}
+.hm-about p{margin:0 0 16px;font-size:17px;color:var(--muted)}
+.hm-about .hm-meta{grid-template-columns:1fr;margin-top:28px}
+@media(max-width:900px){.hm-steps,.hm-about{grid-template-columns:1fr}}
+@media(max-width:620px){.hm-skills li{grid-template-columns:1fr}}
+.hm-about .hm-head h2{font-size:clamp(28px,3vw,40px)}
