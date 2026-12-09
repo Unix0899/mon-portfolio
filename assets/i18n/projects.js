@@ -30,7 +30,7 @@ window.I18N_DICT = {
     'lo.nature': 'Projet personnel · vraies données publiques · 2026',
     'lo.ind': 'Logiciel · Support applicatif',
     'lo.cat': 'Analyse du tri des signalements',
-    'lo.desc': "4&nbsp;850 vrais signalements d'utilisateurs analysés comme une file de support : arrivées, stock non confirmé, issues et doublons, avec trois recommandations.",
+    'lo.desc': "4&nbsp;850 vrais signalements d’utilisateurs analysés comme une file de support. Arrivées, stock non confirmé, issues et doublons, avec trois recommandations.",
     'lo.f1': 'signalements',
     'lo.f2': 'clôturés sans modification du code',
     'ft.1m': 'Harry Mulembwe · Marketing &amp; Data Analyst',

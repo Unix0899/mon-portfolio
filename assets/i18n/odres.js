@@ -12,7 +12,7 @@ window.I18N_DICT = {
 
     'hero.eyebrow': 'Étude de cas · Analyse marketing / commerciale',
     'hero.sub': 'Analyse de la performance marketing &amp; commerciale',
-    'hero.copy': 'Comment relier dépenses d’acquisition, qualité des leads, pipeline commercial et revenus récurrents dans un seul modèle de reporting fiable, et en tirer des décisions budgétaires.',
+    'hero.copy': 'Comment relier dépenses d’acquisition, qualité des leads, pipeline commercial et revenus récurrents dans un seul modèle de reporting fiable et en tirer des décisions budgétaires.',
     'hero.discL': 'Confidentialité',
     'hero.disc': 'Contexte basé sur mon stage chez ODRES Group. Reconstruction technique publique avec des données synthétiques&nbsp;: aucun client, prospect, chiffre d’affaires ni donnée interne d’ODRES n’est présenté.',
     'm.role': 'Rôle',
@@ -33,8 +33,8 @@ window.I18N_DICT = {
     'pb.eyebrow': '01 · Contexte &amp; problème métier',
     'pb.title': 'Dans le scénario reconstruit, les données d’acquisition, du CRM et de facturation sont réparties entre plusieurs sources, ce qui rend difficile de relier les dépenses à la valeur client.',
     'pb.p1': 'ODRES Group développe un ERP (odres.io) qui permet aux restaurants, magasins et autres commerces de gérer leur établissement via plusieurs applications connectées. La croissance dépend de l’acquisition de ces commerces comme abonnés via plusieurs canaux&nbsp;: publicité payante, référencement naturel, trafic direct, e-mail, partenaires et recommandations.',
-    'pb.p2': 'Les dépenses sont dans les plateformes publicitaires, les sessions dans l’outil d’analytics, les leads et les affaires dans le CRM, les clients et les revenus récurrents dans la facturation. On compare alors facilement les canaux sur le volume de leads plutôt que sur les clients et le chiffre d’affaires, et les erreurs de données faussent les totaux sans que personne ne le voie.',
-    'pb.q': 'Quels canaux d’acquisition méritent plus d’investissement, lesquels génèrent du volume de faible qualité, et où le tunnel perd-il de la valeur&nbsp;?',
+    'pb.p2': 'Les dépenses sont dans les plateformes publicitaires, les sessions dans l’outil d’analytics, les leads et les affaires dans le CRM, les clients et les revenus récurrents dans la facturation. On compare alors facilement les canaux sur le volume de leads plutôt que sur les clients et le chiffre d’affaires et les erreurs de données faussent les totaux sans que personne ne le voie.',
+    'pb.q': 'Quels canaux d’acquisition méritent plus d’investissement, lesquels génèrent du volume de faible qualité et où le tunnel perd-il de la valeur&nbsp;?',
 
     'ro.eyebrow': '02 · Mon rôle',
     'ro.title': 'Ce que j’ai fait chez ODRES et ce que j’ai reconstruit publiquement.',
@@ -91,7 +91,7 @@ window.I18N_DICT = {
     'ar.note': 'reconstruit le jeu de données, la base, les exports et les graphiques, puis exécute tous les tests SQL, en une trentaine de secondes.',
 
     'dq.eyebrow': '05 · Qualité des données',
-    'dq.title': 'Les données brutes sont volontairement imparfaites, et le pipeline doit prouver qu’il les a corrigées.',
+    'dq.title': 'Les données brutes sont volontairement imparfaites et le pipeline doit prouver qu’il les a corrigées.',
     'dq.a1': 'Doublons',
     'dq.a2': 'Libellés incohérents',
     'dq.a3': 'Dates invalides',
@@ -105,7 +105,7 @@ window.I18N_DICT = {
     'dq.beforeV': '443 problèmes · 20 contrôles sur 22 en échec',
     'dq.after': 'Après nettoyage',
     'dq.afterV': '0 problème bloquant · 2 avertissements documentés',
-    'dq.p2': 'Deux choix comptent&nbsp;: un score de lead manquant reste <em>inconnu</em> au lieu d’être deviné, et un canal sans dépense n’a <em>pas</em> de CAC, plutôt qu’un CAC de zéro.',
+    'dq.p2': 'Deux choix comptent&nbsp;: un score de lead manquant reste <em>inconnu</em> au lieu d’être deviné et un canal sans dépense n’a <em>pas</em> de CAC, plutôt qu’un CAC de zéro.',
 
     'sq.eyebrow': '06 · Analyse SQL',
     'sq.title': 'La couche de reporting est construite en SQL, pas assemblée à la main.',
@@ -150,7 +150,7 @@ window.I18N_DICT = {
     'pw.e2p': 'Une vraie requête et son résultat&nbsp;: les campagnes qui dépensent beaucoup et convertissent peu.',
     'pw.e3n': 'Preuve 03',
     'pw.e3t': 'Qualité des données',
-    'pw.e3p': 'Problèmes par contrôle, export brut vs couche nettoyée, et lignes avant / après.',
+    'pw.e3p': 'Problèmes par contrôle, export brut vs couche nettoyée et lignes avant / après.',
     'pw.e4n': 'Preuve 04',
     'pw.e4t': 'Modèle de données',
     'pw.e4p': 'Schéma en étoile&nbsp;: 4 tables de faits, 5 dimensions, relations à sens unique.',
@@ -212,7 +212,7 @@ window.I18N_DICT = {
     'st.l6': '→ Preuve business',
 
     'li.eyebrow': '13 · Limites',
-    'li.title': 'Ce que cette étude de cas peut affirmer, et ce qu’elle ne peut pas affirmer.',
+    'li.title': 'Ce que cette étude de cas peut affirmer et ce qu’elle ne peut pas affirmer.',
     'li.1': 'Les données sont synthétiques&nbsp;: les tendances sont réalistes par construction, pas mesurées chez ODRES.',
     'li.2': 'L’attribution est au premier contact (la source du lead dans le CRM)&nbsp;; les parcours multi-contacts ne sont pas modélisés.',
     'li.3': 'Le chiffre d’affaires correspond à la valeur du contrat de première année&nbsp;; la valeur vie client favoriserait les canaux avec moins de churn.',
@@ -220,7 +220,7 @@ window.I18N_DICT = {
     'li.5': 'Les captures montrent le rapport sans filtre&nbsp;; la version interactive est le projet Power BI du dépôt.',
 
     'le.eyebrow': '14 · Ce que j’ai appris',
-    'le.quote': '«&nbsp;Un dashboard n’est fiable que si les données derrière le sont, et un KPI n’a de valeur que s’il change une décision de budget ou de suivi.&nbsp;»',
+    'le.quote': '«&nbsp;Un dashboard n’est fiable que si les données derrière le sont et un KPI n’a de valeur que s’il change une décision de budget ou de suivi.&nbsp;»',
     'le.repoT': 'Dépôt technique',
     'le.repoP': 'Données brutes et nettoyées, base SQLite, 7 fichiers SQL, pipeline Python, modèle Power BI (TMDL) et DAX, documentation, rapport qualité et checklist QA. Une seule commande reconstruit tout&nbsp;: <code>python run_pipeline.py</code>.',
     'le.soon': 'Voir sur GitHub →',

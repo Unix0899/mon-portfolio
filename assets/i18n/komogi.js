@@ -40,8 +40,8 @@ window.I18N_DICT = {
     'stat.4': 'budget estimé des recommandations, hors TVA',
 
     'ctx.eyebrow': '01 · Contexte',
-    'ctx.title': 'Un jeune éditeur indépendant, une série, et un public belge qui ne le connaît pas encore.',
-    'ctx.p1': 'Les Éditions Komogi sont un éditeur indépendant de mangas fondé à Lyon en 2022. Leur première série, <em>The Lion in a Manga Library</em>, est sortie le 27 janvier 2023 au prix de 7,95&nbsp;€, avec deux tomes disponibles au moment de l’étude. En 2023, l’éditeur a participé au Festival d’Angoulême et à la Japan Expo, et la série a été recommandée par le comité de sélection Asie de l’ACBD.',
+    'ctx.title': 'Un jeune éditeur indépendant, une série et un public belge qui ne le connaît pas encore.',
+    'ctx.p1': 'Les Éditions Komogi sont un éditeur indépendant de mangas fondé à Lyon en 2022. Leur première série, <em>The Lion in a Manga Library</em>, est sortie le 27 janvier 2023 au prix de 7,95&nbsp;€, avec deux tomes disponibles au moment de l’étude. En 2023, l’éditeur a participé au Festival d’Angoulême et à la Japan Expo et la série a été recommandée par le comité de sélection Asie de l’ACBD.',
     'ctx.p2': 'Le marché est saturé&nbsp;: le manga est le genre phare du marché de la BD francophone, l’offre est très large, le numérique progresse et le prix du papier augmente. Pour un petit éditeur, la visibilité en librairie et en ligne décide de la survie d’une série au-delà de ses premiers tomes.',
 
     'ch.eyebrow': '02 · Problématique',
@@ -85,7 +85,7 @@ window.I18N_DICT = {
 
     'in.eyebrow': '05 · Insights',
     'in.title': 'Ce que les lecteurs interrogés ont dit.',
-    'in.p': 'Chiffres issus de l’enquête quantitative (135 répondants). Ils décrivent les lecteurs interrogés, pas l’ensemble du marché, et aucun n’est un résultat de vente.',
+    'in.p': 'Chiffres issus de l’enquête quantitative (135 répondants). Ils décrivent les lecteurs interrogés, pas l’ensemble du marché et aucun n’est un résultat de vente.',
     'in.1n': 'Notoriété',
     'in.1t': 'n’avaient jamais entendu parler des Éditions Komogi.',
     'in.1p': 'Pourtant, 26 répondants connaissaient la série sans l’avoir lue et 28 l’avaient déjà vue sans se souvenir du titre&nbsp;: le visuel est remarqué, le nom ne l’est pas.',

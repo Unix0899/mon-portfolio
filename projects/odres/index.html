@@ -66,7 +66,7 @@
       <div class="eyebrow" data-i18n="hero.eyebrow">Case study · Marketing / Commercial analytics</div>
       <h1>ODRES Group</h1>
       <p class="hero-sub" data-i18n="hero.sub">Marketing &amp; Commercial Performance Analytics</p>
-      <p class="hero-copy" data-i18n="hero.copy">How acquisition spend, lead quality, sales pipeline and recurring revenue can be connected in one reliable reporting model, and turned into budget decisions.</p>
+      <p class="hero-copy" data-i18n="hero.copy">How acquisition spend, lead quality, sales pipeline and recurring revenue can be connected in one reliable reporting model and turned into budget decisions.</p>
       <p class="disclosure"><b data-i18n="hero.discL">Confidentiality</b><span data-i18n="hero.disc">Context based on my internship at ODRES Group. Public technical reconstruction using synthetic data: no ODRES client, prospect, revenue or internal data is shown.</span></p>
       <div class="meta-grid">
         <div><span data-i18n="m.role">Role</span><strong data-i18n="m.roleV">Digital Marketing &amp; Data Assistant (internship)</strong></div>
@@ -94,8 +94,8 @@
       </div>
       <div class="prose">
         <p data-i18n="pb.p1">ODRES Group develops an ERP (odres.io) that lets restaurants, shops and other businesses manage their establishment through several connected applications. Growth depends on acquiring these businesses as subscribers through several channels: paid ads, organic search, direct traffic, email, partners and referrals.</p>
-        <p data-i18n="pb.p2">Spend lives in the ad platforms, sessions in web analytics, leads and deals in the CRM, customers and recurring revenue in billing. Channels are easily compared on lead volume instead of customers and revenue, and data issues silently distort totals.</p>
-        <p class="question" data-i18n="pb.q">Which acquisition channels deserve more investment, which ones create low-quality volume, and where does the funnel lose value?</p>
+        <p data-i18n="pb.p2">Spend lives in the ad platforms, sessions in web analytics, leads and deals in the CRM, customers and recurring revenue in billing. Channels are easily compared on lead volume instead of customers and revenue and data issues silently distort totals.</p>
+        <p class="question" data-i18n="pb.q">Which acquisition channels deserve more investment, which ones create low-quality volume and where does the funnel lose value?</p>
       </div>
     </section>
 
@@ -170,7 +170,7 @@
     <section id="quality" class="section split">
       <div>
         <div class="eyebrow" data-i18n="dq.eyebrow">05 · Data quality</div>
-        <h2 data-i18n="dq.title">The raw data is messy on purpose, and the pipeline has to prove it fixed it.</h2>
+        <h2 data-i18n="dq.title">The raw data is messy on purpose and the pipeline has to prove it fixed it.</h2>
         <ul class="clean-list">
           <li data-i18n="dq.a1">Duplicate rows</li>
           <li data-i18n="dq.a2">Inconsistent labels</li>
@@ -189,7 +189,7 @@
           <div class="ba-arrow" aria-hidden="true">↓</div>
           <div class="ba clean"><span data-i18n="dq.after">After cleaning</span><code data-i18n="dq.afterV">0 blocking issues · 2 documented warnings</code></div>
         </div>
-        <p data-i18n="dq.p2">Two choices matter: a missing lead score stays <em>unknown</em> instead of being guessed, and a channel without spend has <em>no</em> CAC rather than a CAC of zero.</p>
+        <p data-i18n="dq.p2">Two choices matter: a missing lead score stays <em>unknown</em> instead of being guessed and a channel without spend has <em>no</em> CAC rather than a CAC of zero.</p>
       </div>
     </section>
 
@@ -260,7 +260,7 @@ ORDER BY spend DESC;</pre>
         </figure>
         <figure class="evidence" id="ev3">
           <a class="shot" href="proof/proof_03_data_quality.jpg" target="_blank" rel="noopener"><img src="proof/proof_03_data_quality.jpg" alt="Data quality before and after cleaning" loading="lazy" width="1288" height="724" /></a>
-          <figcaption><span class="ev-n" data-i18n="pw.e3n">Evidence 03</span><b data-i18n="pw.e3t">Data quality</b><span data-i18n="pw.e3p">Issues per check, raw export vs clean layer, and rows before / after.</span></figcaption>
+          <figcaption><span class="ev-n" data-i18n="pw.e3n">Evidence 03</span><b data-i18n="pw.e3t">Data quality</b><span data-i18n="pw.e3p">Issues per check, raw export vs clean layer and rows before / after.</span></figcaption>
         </figure>
         <figure class="evidence" id="ev4">
           <a class="shot" href="proof/proof_04_model.jpg" target="_blank" rel="noopener"><img src="proof/proof_04_model.jpg" alt="Star-schema data model" loading="lazy" width="1600" height="900" /></a>
@@ -338,7 +338,7 @@ ORDER BY spend DESC;</pre>
     <!-- 16 LEARNED + 17 REPOSITORY -->
     <section id="learned" class="section takeaway">
       <div class="eyebrow" data-i18n="le.eyebrow">14 · What I learned</div>
-      <blockquote data-i18n="le.quote">“A dashboard is only as trustworthy as the data behind it, and a KPI only matters when it changes a budget or a follow-up decision.”</blockquote>
+      <blockquote data-i18n="le.quote">“A dashboard is only as trustworthy as the data behind it and a KPI only matters when it changes a budget or a follow-up decision.”</blockquote>
       <div class="repo-card">
         <div><b data-i18n="le.repoT">Technical repository</b><p data-i18n="le.repoP">Raw and clean data, SQLite database, 7 SQL files, Python pipeline, Power BI model (TMDL) and DAX, documentation, data-quality report and QA checklist. One command rebuilds everything: <code>python run_pipeline.py</code>.</p></div>
         <a class="btn repo-btn" href="https://github.com/Unix0899/odres-marketing-performance-analytics" target="_blank" rel="noopener" data-i18n="le.soon">View on GitHub →</a>
