@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">LibreOffice Support Triage Case Study | Harry Mulembwe</title>
+  <meta name="description" content="An application support analysis of 4,850 real user reports sent to LibreOffice: volume, triage backlog, outcomes, duplicates and three recommendations. Python, SQL, public data." data-i18n-attr="content:meta.desc" />
+  <link rel="canonical" href="https://harry-mulembwe.vercel.app/projects/libreoffice/" />
+  <link rel="alternate" hreflang="en" href="https://harry-mulembwe.vercel.app/projects/libreoffice/?lang=en" />
+  <link rel="alternate" hreflang="fr" href="https://harry-mulembwe.vercel.app/projects/libreoffice/?lang=fr" />
+  <link rel="alternate" hreflang="nl" href="https://harry-mulembwe.vercel.app/projects/libreoffice/?lang=nl" />
+  <link rel="alternate" hreflang="x-default" href="https://harry-mulembwe.vercel.app/projects/libreoffice/" />
+  <meta name="theme-color" content="#0b1330" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Harry Mulembwe" />
+  <meta property="og:url" content="https://harry-mulembwe.vercel.app/projects/libreoffice/" />
+  <meta property="og:title" content="LibreOffice Support Triage Case Study | Harry Mulembwe" />
+  <meta property="og:description" content="An application support analysis of 4,850 real user reports sent to LibreOffice: volume, triage backlog, outcomes, duplicates and three recommendations. Python, SQL, public data." />
+  <meta property="og:image" content="https://harry-mulembwe.vercel.app/projects/libreoffice/proof/fig_02_closed_outcomes.jpg" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="fr_BE" />
+  <meta property="og:locale:alternate" content="nl_BE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LibreOffice Support Triage Case Study | Harry Mulembwe" />
+  <meta name="twitter:description" content="An application support analysis of 4,850 real user reports sent to LibreOffice: volume, triage backlog, outcomes, duplicates and three recommendations. Python, SQL, public data." />
+  <meta name="twitter:image" content="https://harry-mulembwe.vercel.app/projects/libreoffice/proof/fig_02_closed_outcomes.jpg" />
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+  <script>
+    (function(){var r=document.documentElement,l;r.classList.add('js');
+    try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')}catch(e){}
+    if(!l){var n=(navigator.language||'').slice(0,2).toLowerCase();l=(n==='fr'||n==='nl')?n:'en'}
+    if(['en','fr','nl'].indexOf(l)<0)l='en';r.setAttribute('data-lang',l);
+    if(l!=='en'){r.classList.add('i18n-pending');setTimeout(function(){r.classList.remove('i18n-pending')},1500)}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/marketing-case.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="../../assets/common.css" />
+</head>
+<body class="ev">
+  <div class="progress" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="../../support/">← <span class="brand-name">Harry Mulembwe</span></a>
+    <div class="topbar-right">
+      <nav>
+        <a href="#problem" data-i18n="nav.problem">Problem</a>
+        <a href="#approach" data-i18n="nav.method">Approach</a>
+        <a href="#results" data-i18n="nav.results">Results</a>
+        <a href="#recommendations" data-i18n="nav.reco">Recommendations</a>
+        <a href="#limits" data-i18n="nav.limits">Limits</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.lang">
+        <button type="button" data-lang-btn="en" lang="en" title="English" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="fr" lang="fr" title="Français" aria-pressed="false">FR</button>
+        <button type="button" data-lang-btn="nl" lang="nl" title="Nederlands" aria-pressed="false">NL</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section ev-hero">
+      <div class="ev-top">
+        <div class="ev-text">
+          <div class="eyebrow" data-i18n="hero.eyebrow">Case study · Application support / Triage analytics</div>
+          <h1><span>LibreOffice</span> <span class="hl">Support Triage</span> <span>Analytics</span></h1>
+          <p class="hero-sub" data-i18n="hero.sub">What happens to the reports users send to an application's support channel?</p>
+          <span class="type-badge" data-i18n="hero.badge">Personal project · real public data</span>
+          <p class="hero-copy" data-i18n="hero.copy">I analysed 4,850 reports that LibreOffice users sent in twelve months, the way a support lead would: how many arrive, how many wait, how they end and which problems keep coming back.</p>
+        </div>
+        <div class="ev-collage" aria-hidden="true">
+          <span class="sc sc1"><img src="proof/fig_02_closed_outcomes.jpg" alt="" /></span>
+          <span class="sc sc2"><img src="proof/fig_03_open_backlog.jpg" alt="" /></span>
+          <span class="sc sc3"><img src="proof/fig_04_known_problems.jpg" alt="" /></span>
+          <span class="ev-tile"><b data-i18n="num.pct64">64%</b><i data-i18n="cg.tile">of closed reports needed no code change</i></span>
+          <span class="ev-badge"><b>6 / 6</b><i data-i18n="cg.badge">checks pass on every rebuild</i></span>
+          <span class="ev-live" data-i18n="cg.live">Python figures · real data</span>
+        </div>
+      </div>
+      <p class="ev-cap" data-i18n="hero.cap">Three of the five analysis figures I produced with my Python pipeline.</p>
+      <p class="disclosure"><b data-i18n="hero.discL">Personal project · real public data</b><span data-i18n="hero.disc">No synthetic data and no personal data. Every report comes from the public Bugzilla of The Document Foundation, which publishes LibreOffice. I never requested reporter names or e-mail addresses. Statuses are those of 2 December 2026.</span></p>
+      <div class="meta-grid">
+        <div><span data-i18n="m.type">Type</span><strong data-i18n="m.typeV">Personal project</strong></div>
+        <div><span data-i18n="m.data">Data</span><strong data-i18n="m.dataV">Public Bugzilla REST API</strong></div>
+        <div><span data-i18n="m.scope">Scope</span><strong data-i18n="m.scopeV">4,850 reports · Dec 2025 to Nov 2026</strong></div>
+        <div><span data-i18n="m.qa">Controls</span><strong data-i18n="m.qaV">Quality assertions · 6 checks</strong></div>
+      </div>
+      <div class="stack">
+        <span>Python</span><span>pandas</span><span>SQL</span><span>SQLite</span><span>matplotlib</span><span>REST API</span><span data-i18n="tag.support">Application support</span><span data-i18n="tag.triage">Triage analytics</span>
+      </div>
+    </section>
+
+    <div class="ev-ticker" aria-hidden="true">
+      <div class="ev-track"><span data-i18n="tk.1">4,850 USER REPORTS</span><i>✦</i><span data-i18n="tk.2">12 MONTHS</span><i>✦</i><span data-i18n="tk.3">16 SQL QUERIES</span><i>✦</i><span data-i18n="tk.4">REAL PUBLIC DATA</span><i>✦</i></div>
+      <div class="ev-track"><span data-i18n="tk.1">4,850 USER REPORTS</span><i>✦</i><span data-i18n="tk.2">12 MONTHS</span><i>✦</i><span data-i18n="tk.3">16 SQL QUERIES</span><i>✦</i><span data-i18n="tk.4">REAL PUBLIC DATA</span><i>✦</i></div>
+    </div>
+
+    <section class="stats section narrow">
+      <article class="reveal" style="--i:0"><strong data-i18n="num.reports">4,850</strong><span data-i18n="stat.1">user reports analysed, about 400 a month</span></article>
+      <article class="reveal" style="--i:1"><strong data-i18n="num.pct64">64%</strong><span data-i18n="stat.2">of closed reports ended without a code change</span></article>
+      <article class="reveal" style="--i:2"><strong>902</strong><span data-i18n="stat.3">reports still unconfirmed after three months</span></article>
+      <article class="reveal" style="--i:3"><strong>15</strong><span data-i18n="stat.4">duplicates of one problem that is not a defect</span></article>
+    </section>
+
+    <section id="problem" class="section split">
+      <div>
+        <div class="eyebrow" data-i18n="pb.eyebrow">01 · The problem</div>
+        <h2 data-i18n="pb.title">Every support channel receives more reports than it can read.</h2>
+      </div>
+      <div class="prose">
+        <p data-i18n="pb.p1">LibreOffice is the free office suite used by millions of people and many public administrations. Its users report problems in a public tracker, where a small team, largely volunteers, reads, reproduces and sorts them.</p>
+        <p data-i18n="pb.p2">That is the work of an application support team: qualify a request, ask for what is missing, spot a duplicate, pass a real defect to the developers and close the rest.</p>
+        <p class="question" data-i18n="pb.q">Where does the triage effort go? What would reduce it?</p>
+      </div>
+    </section>
+
+    <section id="approach" class="section role-card">
+      <div class="eyebrow" data-i18n="ap.eyebrow">02 · My approach</div>
+      <h2 data-i18n="ap.title">Read the reports as a support lead would, then let the data answer.</h2>
+      <div class="insights-grid ev-steps">
+        <article class="reveal" style="--i:0"><span>01</span><h3 data-i18n="ap.1t">Collect public fields only</h3><p data-i18n="ap.1p">One call per month to the public Bugzilla REST API, with 14 fields: component, version, severity, status, resolution, operating system, dates and title. No names, no e-mails.</p></article>
+        <article class="reveal" style="--i:1"><span>02</span><h3 data-i18n="ap.2t">Clean and define the scope</h3><p data-i18n="ap.2p">I removed 89 account deletion requests, which are not product reports, grouped the resolutions into six outcomes and computed the age of each report on the snapshot date.</p></article>
+        <article class="reveal" style="--i:2"><span>03</span><h3 data-i18n="ap.3t">Model and query in SQL</h3><p data-i18n="ap.3p">A SQLite table with constraints, three views and 16 queries: monthly intake, status mix, outcomes, backlog age, duplicate concentration, regressions and medians.</p></article>
+        <article class="reveal" style="--i:0"><span>04</span><h3 data-i18n="ap.4t">Check before publishing</h3><p data-i18n="ap.4p">Assertions stop the pipeline if a report is counted twice, if an open report has a resolution or if a duplicate has no original. Six checks confirm every figure quoted on this page.</p></article>
+        <article class="reveal" style="--i:1"><span>05</span><h3 data-i18n="ap.5t">End with decisions</h3><p data-i18n="ap.5p">Each result leads to an action a triage team could take next week, written in plain language.</p></article>
+      </div>
+    </section>
+
+    <section id="data" class="section">
+      <div class="eyebrow" data-i18n="da.eyebrow">03 · The data</div>
+      <h2 data-i18n="da.title">How a report ends, in six groups.</h2>
+      <p class="lead-p" data-i18n="da.p">Bugzilla records a technical resolution. I grouped them into outcomes a support team reads at a glance.</p>
+      <div class="table-wrap reveal">
+        <table class="data-table">
+          <thead><tr><th data-i18n="da.th1">Outcome group</th><th data-i18n="da.th2">Bugzilla resolutions</th><th data-i18n="da.th3">Closed reports</th></tr></thead>
+          <tbody>
+            <tr><td data-i18n="da.o1">Fixed</td><td>FIXED</td><td>755</td></tr>
+            <tr><td data-i18n="da.o2">Duplicate</td><td>DUPLICATE</td><td>666</td></tr>
+            <tr><td data-i18n="da.o3">Not a defect</td><td>WORKSFORME, NOTABUG, INVALID</td><td>573</td></tr>
+            <tr><td data-i18n="da.o4">Insufficient information</td><td>INSUFFICIENTDATA</td><td>171</td></tr>
+            <tr><td data-i18n="da.o5">Declined</td><td>WONTFIX</td><td>64</td></tr>
+            <tr><td data-i18n="da.o6">Outside scope</td><td>NOTOURBUG, MOVED</td><td>56</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note" data-i18n="da.note">Closed without a code change = duplicate, not a defect, insufficient information and outside scope.</p>
+    </section>
+
+    <section id="results" class="section ev-results">
+      <div class="eyebrow" data-i18n="rs.eyebrow">04 · The results</div>
+      <h2 data-i18n="rs.title">What I found: most of the triage work is not about fixing.</h2>
+      <p class="ev-caveat" data-i18n="rs.note">Statuses on 2 December 2026. Recent reports have had less time to be handled.</p>
+      <div class="insights-grid">
+        <article class="reveal" style="--i:0"><span data-i18n="rs.1n">Result 01</span><strong class="big" data-i18n="num.pct64">64%</strong><h3 data-i18n="rs.1t">Two closed reports in three needed no code change.</h3><p data-i18n="rs.1p">Of 2,285 closed reports, 1,466 were duplicates (666), not a defect (573), lacking information (171) or outside scope (56). Only 755 were fixed.</p></article>
+        <article class="reveal" style="--i:1"><span data-i18n="rs.2n">Result 02</span><strong class="big" data-i18n="num.days">1.7</strong><h3 data-i18n="rs.2t">These reports are closed fast.</h3><p data-i18n="rs.2p">A duplicate is closed within 1.7 days at the median, a report that is not a defect within 2.1 days. A fix takes up to 22.7 days at the median.</p></article>
+        <article class="reveal" style="--i:2"><span data-i18n="rs.3n">Result 03</span><strong class="big">902</strong><h3 data-i18n="rs.3t">The unconfirmed stock grows old.</h3><p data-i18n="rs.3p">1,229 reports are still unconfirmed: nobody has reproduced them yet. 902 of them (73%) are older than three months, mostly in Writer (259) and Calc (227).</p></article>
+        <article class="reveal" style="--i:0"><span data-i18n="rs.4n">Result 04</span><strong class="big">204</strong><h3 data-i18n="rs.4t">The same problems come back.</h3><p data-i18n="rs.4p">666 duplicates point to 444 original reports. 40 originals with three or more duplicates account for 204 of them. The first one, a tab that disappears after indenting, is expected behaviour: it was reported 15 more times.</p></article>
+        <article class="reveal" style="--i:1"><span data-i18n="rs.5n">Result 05</span><strong class="big">321</strong><h3 data-i18n="rs.5t">Missing information costs the most time.</h3><p data-i18n="rs.5p">321 reports are waiting for the user to answer, 198 of them for more than three months. The 171 reports closed for insufficient information stayed open up to 212 days at the median.</p></article>
+        <article class="reveal" style="--i:2"><span data-i18n="rs.6n">Result 06</span><strong class="big" data-i18n="num.pct45">45%</strong><h3 data-i18n="rs.6t">Regressions are fixed more often.</h3><p data-i18n="rs.6p">When something that worked stops working, the report is fixed in 45% of cases, against 14% for other incidents. Writer and Calc receive 54% of all reports.</p></article>
+      </div>
+    </section>
+
+    <section id="proof" class="section">
+      <div class="eyebrow" data-i18n="fg.eyebrow">05 · Analysis outputs</div>
+      <h2 data-i18n="fg.title">Five figures produced by my pipeline.</h2>
+      <p class="lead-p" data-i18n="fg.p">Produced with Python (matplotlib) from the SQLite model. Click an image to see it full size.</p>
+      <div class="evidence-grid">
+        <figure class="evidence wide reveal" id="fig1">
+          <a class="shot" href="proof/fig_01_monthly_intake.jpg" target="_blank" rel="noopener"><img src="proof/fig_01_monthly_intake.jpg" alt="Monthly intake" data-i18n-attr="alt:fg.1t" loading="lazy" width="1282" height="675" /></a>
+          <figcaption><span class="ev-n" data-i18n="fg.1n">Figure 01</span><b data-i18n="fg.1t">Monthly intake</b><span data-i18n="fg.1p">About 400 reports a month, with a peak of 521 in February 2026; 176 of them concern version 26.2.</span></figcaption>
+        </figure>
+        <figure class="evidence reveal" id="fig2">
+          <a class="shot" href="proof/fig_02_closed_outcomes.jpg" target="_blank" rel="noopener"><img src="proof/fig_02_closed_outcomes.jpg" alt="How closed reports ended" data-i18n-attr="alt:fg.2t" loading="lazy" width="1473" height="660" /></a>
+          <figcaption><span class="ev-n" data-i18n="fg.2n">Figure 02</span><b data-i18n="fg.2t">How closed reports ended</b><span data-i18n="fg.2p">Orange: closed without a code change.</span></figcaption>
+        </figure>
+        <figure class="evidence reveal" id="fig3">
+          <a class="shot" href="proof/fig_03_open_backlog.jpg" target="_blank" rel="noopener"><img src="proof/fig_03_open_backlog.jpg" alt="Open stock by status and age" data-i18n-attr="alt:fg.3t" loading="lazy" width="1514" height="660" /></a>
+          <figcaption><span class="ev-n" data-i18n="fg.3n">Figure 03</span><b data-i18n="fg.3t">Open stock by status and age</b><span data-i18n="fg.3p">Darker means older. Unconfirmed reports form the largest and oldest block.</span></figcaption>
+        </figure>
+        <figure class="evidence wide reveal" id="fig4">
+          <a class="shot" href="proof/fig_04_known_problems.jpg" target="_blank" rel="noopener"><img src="proof/fig_04_known_problems.jpg" alt="Known problems that attract duplicates" data-i18n-attr="alt:fg.4t" loading="lazy" width="1600" height="605" /></a>
+          <figcaption><span class="ev-n" data-i18n="fg.4n">Figure 04</span><b data-i18n="fg.4t">Known problems that attract duplicates</b><span data-i18n="fg.4p">Orange: the original was closed as not a LibreOffice defect.</span></figcaption>
+        </figure>
+        <figure class="evidence wide reveal" id="fig5">
+          <a class="shot" href="proof/fig_05_components.jpg" target="_blank" rel="noopener"><img src="proof/fig_05_components.jpg" alt="Reports by component" data-i18n-attr="alt:fg.5t" loading="lazy" width="1502" height="706" /></a>
+          <figcaption><span class="ev-n" data-i18n="fg.5n">Figure 05</span><b data-i18n="fg.5t">Reports by component</b><span data-i18n="fg.5p">Orange: share still unconfirmed.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="recommendations" class="section role-card">
+      <div class="eyebrow" data-i18n="rc.eyebrow">06 · Recommendations</div>
+      <h2 data-i18n="rc.title">Three actions for the triage team.</h2>
+      <div class="insights-grid ev-steps">
+        <article class="reveal" style="--i:0"><span>01</span><h3 data-i18n="rc.1t">Publish a known problems page</h3><p data-i18n="rc.1p">Start with expected behaviour such as the disappearing tab and with the 40 originals that received three or more duplicates. Answering once costs less than closing 15 duplicates.</p></article>
+        <article class="reveal" style="--i:1"><span>02</span><h3 data-i18n="rc.2t">Guide the report form</h3><p data-i18n="rc.2p">Ask for the version, the operating system, the steps and a sample file before the report is sent. That targets the 321 reports waiting for the user and the 171 closed for missing information.</p></article>
+        <article class="reveal" style="--i:2"><span>03</span><h3 data-i18n="rc.3t">Review old unconfirmed reports every week</h3><p data-i18n="rc.3p">Start with Writer and Calc. Take the reports unconfirmed for more than 90 days and decide for each one: confirm, ask or close.</p></article>
+      </div>
+    </section>
+
+    <section id="limits" class="section split">
+      <div>
+        <div class="eyebrow" data-i18n="li.eyebrow">07 · The limits</div>
+        <h2 data-i18n="li.title">What this analysis can claim. What it cannot.</h2>
+      </div>
+      <ul class="ev-limits">
+        <li data-i18n="li.1">It is a snapshot: statuses are those of 2 December 2026.</li>
+        <li data-i18n="li.2">The public API gives no closing date. Durations are measured until the last change, so they are upper bounds.</li>
+        <li data-i18n="li.3">LibreOffice is triaged mostly by volunteers. The figures describe this process, not a commercial service level.</li>
+        <li data-i18n="li.4">A report closed without a code change is not useless: a good duplicate can add information.</li>
+        <li data-i18n="li.5">Reporters and triagers set the component and the operating system. Both are often left generic.</li>
+      </ul>
+    </section>
+
+    <section id="learned" class="section takeaway">
+      <div class="eyebrow" data-i18n="le.eyebrow">08 · What to take away</div>
+      <blockquote data-i18n="le.quote">“A support queue is not only a list of defects. Most of the work is sorting, asking and explaining.”</blockquote>
+      <div class="ev-repo reveal">
+        <b data-i18n="le.repoT">Project contents</b>
+        <p data-i18n="le.repoP">Collection script, Python cleaning pipeline, SQLite model with constraints, 16 SQL queries, five figures, checks and documentation. One command rebuilds everything: <code>python run_pipeline.py</code>.</p>
+        <p style="margin-top:14px"><a class="btn" href="https://github.com/Unix0899/libreoffice-support-triage-analytics" target="_blank" rel="noopener" data-i18n="le.gh">View the code on GitHub →</a></p>
+      </div>
+      <div class="cta-row">
+        <a class="btn" href="mailto:Harrymulembwe09@gmail.com" data-i18n="le.contact">Contact me</a>
+        <a class="btn ghost" href="https://linkedin.com/in/harry-mulembwe" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Unix0899/libreoffice-support-triage-analytics" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="../../support/" data-i18n="le.support">Application support profile →</a>
+        <a class="btn ghost" href="../../projects/" data-i18n="le.all">All projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer data-i18n="footer">Harry Mulembwe · Marketing & Data Analyst · Brussels · Personal project on real public data</footer>
+
+  <script src="../../assets/i18n/libreoffice.js"></script>
+  <script src="../../assets/i18n.js"></script>
+  <script src="../../assets/site.js"></script>
+</body>
+</html>

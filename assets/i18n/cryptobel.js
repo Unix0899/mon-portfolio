@@ -202,7 +202,7 @@ window.I18N_DICT = {
     "le.contact": "Me contacter",
     "le.all": "Tous les projets",
     "le.next": "Étude de cas suivante&nbsp;: ODRES Group →",
-    "footer": "Harry Mulembwe · Junior Data Analyst &amp; Application Support · Bruxelles"
+    "footer": "Harry Mulembwe · Marketing &amp; Data Analyst · Bruxelles"
   },
   "nl": {
     "meta.title": "Case study Cryptobel | Harry Mulembwe",
@@ -406,6 +406,6 @@ window.I18N_DICT = {
     "le.contact": "Contacteer me",
     "le.all": "Alle projecten",
     "le.next": "Volgende case study: ODRES Group →",
-    "footer": "Harry Mulembwe · Junior Data Analyst &amp; Application Support · Brussel"
+    "footer": "Harry Mulembwe · Marketing &amp; Data Analyst · Brussel"
   }
 };
