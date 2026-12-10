@@ -1,4 +1,7 @@
 {
   "trailingSlash": true,
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/marketing/", "destination": "/", "permanent": false }
+  ]
 }
