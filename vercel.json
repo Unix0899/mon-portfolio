@@ -2,6 +2,20 @@
   "trailingSlash": true,
   "cleanUrls": true,
   "redirects": [
-    { "source": "/marketing/", "destination": "/", "permanent": false }
+    {
+      "source": "/marketing/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/data/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/support/",
+      "destination": "/",
+      "permanent": false
+    }
   ]
 }
