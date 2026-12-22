@@ -147,13 +147,24 @@
         if (end >= 1000) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
         return prefix + s + suffix;
       };
+      // The element keeps its real value as text the whole time. The moving number is only
+      // painted on top through data-anim (see common.css), so a reader, a crawler or a stalled
+      // animation never ends up with a wrong figure.
+      var finished = false;
+      var finish = function () {
+        if (finished) return;
+        finished = true; el.classList.remove('is-counting'); el.removeAttribute('data-anim');
+      };
       var step = function (ts) {
+        if (finished) return;
         if (start === null) start = ts;
         var p = Math.min((ts - start) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = fmt(end * eased);
-        if (p < 1) requestAnimationFrame(step); else el.textContent = raw;
+        el.setAttribute('data-anim', fmt(end * eased));
+        if (p < 1) requestAnimationFrame(step); else finish();
       };
+      el.setAttribute('data-anim', fmt(0)); el.classList.add('is-counting');
       requestAnimationFrame(step);
+      setTimeout(finish, dur + 900);
     };
     var co = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {

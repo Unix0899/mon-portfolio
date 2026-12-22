@@ -56,6 +56,7 @@
 .hm-row .hm-go::after{content:"";position:absolute;inset:0}
 .hm-note{margin:18px 0 0;font-size:13px;color:var(--muted)}
 .hm-more{margin:32px 0 0}
+.hm-pme .hm-head{margin-bottom:0}
 
 .hm .lp-contact{padding:clamp(56px,7vw,100px) 0}
 

@@ -16,6 +16,46 @@
       "source": "/support/",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Marketing_Data_Analyst.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_EN.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Marketing_Data_Analyst_FR.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_FR.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Junior_Data_Analyst_EN.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_EN.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Junior_Data_Analyst_FR.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_FR.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Junior_Application_Support_EN.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_EN.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Junior_Application_Support_FR.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_FR.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Business_Support_EN.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_EN.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/cv/Harry_Mulembwe_CV_Business_Support_FR.pdf",
+      "destination": "/assets/cv/Harry_Mulembwe_CV_Data_Analyst_FR.pdf",
+      "permanent": false
     }
   ]
 }

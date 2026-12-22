@@ -38,9 +38,9 @@ window.I18N_DICT = {
 
     'ro.eyebrow': '02 · Mon rôle',
     'ro.title': 'Ce que j’ai fait chez ODRES et ce que j’ai reconstruit publiquement.',
-    'ro.p': 'Pendant mon stage chez ODRES Group, j’ai structuré les données des clients lors de leur intégration, suivi les KPI de prospection et d’intégration et traduit les analyses en recommandations marketing et commerciales. Pour montrer ce type de travail de reporting publiquement sans exposer d’informations de l’entreprise, j’ai reconstruit un environnement de reporting représentatif avec des données synthétiques.',
+    'ro.p': 'Pendant mon stage chez ODRES Group, j’ai construit et alimenté le reporting Power BI hebdomadaire, structuré les données des clients lors de leur intégration, suivi les KPI de prospection et d’intégration et traduit les analyses en recommandations marketing et commerciales. Pour montrer ce type de travail de reporting publiquement sans exposer d’informations de l’entreprise, j’ai reconstruit un environnement de reporting représentatif avec des données synthétiques.',
     'ro.realT': 'Stage · ODRES Group',
-    'ro.r1': 'Encodage et structuration des données des entreprises clientes, de leurs fournisseurs et de leurs produits dans Excel et dans l’ERP odres.io lors de l’intégration de nouveaux clients. Ces données alimentaient les rapports Power BI récurrents de la direction.',
+    'ro.r1': 'Encodage et structuration des données des entreprises clientes, de leurs fournisseurs et de leurs produits dans Excel et dans l’ERP odres.io lors de l’intégration de nouveaux clients. J’ai construit et alimenté le reporting Power BI hebdomadaire.',
     'ro.r2': 'Suivi des KPI de prospection et d’intégration des nouveaux clients',
     'ro.r3': 'Traduction des analyses en recommandations marketing et commerciales',
     'ro.pubT': 'Reconstruction publique · cette étude de cas',
@@ -269,9 +269,9 @@ window.I18N_DICT = {
 
     'ro.eyebrow': '02 · Mijn rol',
     'ro.title': 'Wat ik bij ODRES deed en wat ik publiek heb gereconstrueerd.',
-    'ro.p': 'Tijdens mijn stage bij ODRES Group structureerde ik klantdata bij de onboarding van nieuwe klanten. Ik volgde de KPI’s van prospectie en onboarding op en zette analyses om in marketing- en commerciële aanbevelingen. Om dit soort rapporteringswerk publiek te tonen zonder bedrijfsinformatie prijs te geven, heb ik een representatieve rapporteringsomgeving gereconstrueerd met synthetische data.',
+    'ro.p': 'Tijdens mijn stage bij ODRES Group heb ik de wekelijkse Power BI-rapportering gebouwd en gevoed. Ik structureerde klantdata bij de onboarding van nieuwe klanten. Ik volgde de KPI’s van prospectie en onboarding op en zette analyses om in marketing- en commerciële aanbevelingen. Om dit soort rapporteringswerk publiek te tonen zonder bedrijfsinformatie prijs te geven, heb ik een representatieve rapporteringsomgeving gereconstrueerd met synthetische data.',
     'ro.realT': 'Stage · ODRES Group',
-    'ro.r1': 'Invoeren en structureren van de data van klantbedrijven, hun leveranciers en hun producten in Excel en in het ERP odres.io bij de onboarding van nieuwe klanten. Deze data voedden de terugkerende Power BI-rapporten voor de directie.',
+    'ro.r1': 'Invoeren en structureren van de data van klantbedrijven, hun leveranciers en hun producten in Excel en in het ERP odres.io bij de onboarding van nieuwe klanten. Ik heb de wekelijkse Power BI-rapportering gebouwd en gevoed.',
     'ro.r2': 'Opvolging van de KPI’s van prospectie en onboarding van nieuwe klanten',
     'ro.r3': 'Analyses vertalen naar marketing- en commerciële aanbevelingen',
     'ro.pubT': 'Publieke reconstructie · deze case study',
